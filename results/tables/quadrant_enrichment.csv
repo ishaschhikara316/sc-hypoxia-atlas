@@ -1,0 +1,17 @@
+quadrant,lineage,count,fraction,total_in_quadrant
+High ROS / High Alt,immune,6,0.194,31
+High ROS / High Alt,stromal,2,0.065,31
+High ROS / High Alt,epithelial,8,0.258,31
+High ROS / High Alt,other,15,0.484,31
+High ROS / Low Alt,immune,1,0.083,12
+High ROS / Low Alt,stromal,0,0.0,12
+High ROS / Low Alt,epithelial,1,0.083,12
+High ROS / Low Alt,other,10,0.833,12
+Low ROS / Low Alt,immune,4,0.133,30
+Low ROS / Low Alt,stromal,1,0.033,30
+Low ROS / Low Alt,epithelial,3,0.1,30
+Low ROS / Low Alt,other,22,0.733,30
+Low ROS / High Alt,immune,1,0.083,12
+Low ROS / High Alt,stromal,2,0.167,12
+Low ROS / High Alt,epithelial,1,0.083,12
+Low ROS / High Alt,other,8,0.667,12

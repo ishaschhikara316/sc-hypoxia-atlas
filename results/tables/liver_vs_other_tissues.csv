@@ -1,0 +1,58 @@
+shared_type,cell_type,gene,liver_nTPM,other_mean_nTPM,fold_change,in_ros,in_altitude
+endothelial,endothelial cells,AEBP2,22.7,24.15,0.939,False,True
+endothelial,endothelial cells,BACH1,34.0,27.12,1.253,True,False
+endothelial,endothelial cells,CDC42,217.9,276.26,0.789,False,True
+endothelial,endothelial cells,EPO,3.8,0.07,45.493,False,True
+endothelial,endothelial cells,G6PD,16.4,15.44,1.061,True,False
+endothelial,endothelial cells,GC,428.3,0.15,2628.556,False,True
+endothelial,endothelial cells,GLRX2,16.4,22.45,0.73,True,False
+endothelial,endothelial cells,GRB2,63.0,57.47,1.096,False,True
+endothelial,endothelial cells,GSR,29.0,12.73,2.276,True,False
+endothelial,endothelial cells,HK2,2.5,2.69,0.927,False,True
+endothelial,endothelial cells,HMOX1,22.7,27.51,0.825,True,True
+endothelial,endothelial cells,LDHA,201.5,425.05,0.474,False,True
+endothelial,endothelial cells,MAFG,25.2,27.78,0.907,True,False
+endothelial,endothelial cells,MSRA,18.9,28.02,0.674,True,False
+endothelial,endothelial cells,NCF2,10.1,1.38,7.267,True,False
+endothelial,endothelial cells,SENP1,12.6,9.44,1.333,False,True
+endothelial,endothelial cells,SLC7A11,0.0,3.58,0.0,True,False
+endothelial,endothelial cells,SQSTM1,138.6,284.32,0.487,True,False
+endothelial,endothelial cells,TXNRD1,37.8,50.55,0.748,True,False
+fibroblasts,fibroblasts,AEBP2,13.0,24.1,0.539,False,True
+fibroblasts,fibroblasts,BACH1,28.5,27.27,1.045,True,False
+fibroblasts,fibroblasts,CDC42,272.8,230.88,1.181,False,True
+fibroblasts,fibroblasts,EPO,0.0,0.11,0.0,False,True
+fibroblasts,fibroblasts,G6PD,10.7,35.82,0.299,True,False
+fibroblasts,fibroblasts,GC,36.8,0.06,542.951,False,True
+fibroblasts,fibroblasts,GLRX2,15.4,28.13,0.547,True,False
+fibroblasts,fibroblasts,GRB2,45.1,46.51,0.969,False,True
+fibroblasts,fibroblasts,GSR,10.7,11.14,0.96,True,False
+fibroblasts,fibroblasts,HK2,0.0,4.69,0.0,False,True
+fibroblasts,fibroblasts,HMOX1,26.1,50.11,0.521,True,True
+fibroblasts,fibroblasts,LDHA,125.7,620.64,0.203,False,True
+fibroblasts,fibroblasts,MAFG,39.1,30.98,1.262,True,False
+fibroblasts,fibroblasts,MSRA,20.2,14.18,1.424,True,False
+fibroblasts,fibroblasts,NCF2,1.2,1.97,0.606,True,False
+fibroblasts,fibroblasts,SENP1,8.3,6.8,1.219,False,True
+fibroblasts,fibroblasts,SLC7A11,4.7,4.75,0.988,True,False
+fibroblasts,fibroblasts,SQSTM1,122.1,417.45,0.292,True,False
+fibroblasts,fibroblasts,TXNRD1,30.8,86.1,0.358,True,False
+t-cells,t-cells,AEBP2,25.2,29.14,0.864,False,True
+t-cells,t-cells,BACH1,8.5,33.87,0.251,True,False
+t-cells,t-cells,CDC42,433.25,354.27,1.223,False,True
+t-cells,t-cells,EPO,0.45,0.0,37.908,False,True
+t-cells,t-cells,G6PD,71.28,30.69,2.322,True,False
+t-cells,t-cells,GC,62.22,0.02,2442.477,False,True
+t-cells,t-cells,GLRX2,13.52,15.95,0.848,True,False
+t-cells,t-cells,GRB2,68.15,106.3,0.641,False,True
+t-cells,t-cells,GSR,17.5,19.32,0.905,True,False
+t-cells,t-cells,HK2,1.6,3.78,0.423,False,True
+t-cells,t-cells,HMOX1,4.65,6.27,0.741,True,True
+t-cells,t-cells,LDHA,222.35,393.96,0.564,False,True
+t-cells,t-cells,MAFG,8.85,16.02,0.552,True,False
+t-cells,t-cells,MSRA,16.48,16.83,0.979,True,False
+t-cells,t-cells,NCF2,2.25,1.9,1.176,True,False
+t-cells,t-cells,SENP1,5.75,11.72,0.49,False,True
+t-cells,t-cells,SLC7A11,0.32,0.68,0.474,True,False
+t-cells,t-cells,SQSTM1,121.32,238.34,0.509,True,False
+t-cells,t-cells,TXNRD1,25.65,31.71,0.809,True,False

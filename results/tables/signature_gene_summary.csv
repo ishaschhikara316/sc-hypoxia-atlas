@@ -1,0 +1,20 @@
+gene,in_ros,in_altitude,mean_across_celltypes,max_celltype,max_expression,n_celltypes_expressed
+AEBP2,False,True,23.94,syncytiotrophoblasts,87.5,84
+BACH1,True,False,40.7,late spermatids,413.46,84
+CDC42,False,True,276.74,langerhans cells,822.1,85
+EPO,False,True,0.85,extravillous trophoblasts,28.77,38
+G6PD,True,False,27.66,oocytes,135.3,85
+GC,False,True,64.73,hepatocytes,3306.24,30
+GLRX2,True,False,52.81,late spermatids,1893.41,84
+GRB2,False,True,77.82,neutrophils,395.4,85
+GSR,True,False,20.63,neutrophils,74.0,85
+HK2,False,True,16.92,cone photoreceptor cells,125.7,83
+HMOX1,True,True,51.8,syncytiotrophoblasts,642.5,82
+LDHA,False,True,466.09,extravillous trophoblasts,2245.3,85
+MAFG,True,False,30.12,late spermatids,119.2,85
+MSRA,True,False,49.71,excitatory neurons,581.67,85
+NCF2,True,False,28.44,neutrophils,924.5,79
+SENP1,False,True,8.4,spermatocytes,92.67,85
+SLC7A11,True,False,13.35,astrocytes,349.6,78
+SQSTM1,True,False,325.7,syncytiotrophoblasts,2518.9,85
+TXNRD1,True,False,50.75,alveolar cells type 1,243.4,85

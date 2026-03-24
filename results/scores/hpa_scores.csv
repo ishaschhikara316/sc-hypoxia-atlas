@@ -1,0 +1,1375 @@
+tissue,cell_type,gene_set,mean_nTPM,n_genes_scored,n_genes_in_set
+adipose tissue,adipocytes,hallmark_hypoxia,276.232512315271,203,208
+adipose tissue,b-cells,hallmark_hypoxia,173.10492610837437,203,208
+adipose tissue,dendritic cells,hallmark_hypoxia,124.1536945812808,203,208
+adipose tissue,fibroblasts,hallmark_hypoxia,363.2000000000001,203,208
+adipose tissue,macrophages,hallmark_hypoxia,367.43366174055825,203,208
+adipose tissue,monocytes,hallmark_hypoxia,332.35517241379307,203,208
+adipose tissue,nk-cells,hallmark_hypoxia,170.40172413793104,203,208
+adipose tissue,schwann cells,hallmark_hypoxia,205.5088669950739,203,208
+adipose tissue,smooth muscle cells,hallmark_hypoxia,195.807881773399,203,208
+adipose tissue,t-cells,hallmark_hypoxia,221.13884588318084,203,208
+adipose tissue,adipocytes,altitude_genes_114,161.84716981132075,106,110
+adipose tissue,b-cells,altitude_genes_114,169.2367924528302,106,110
+adipose tissue,dendritic cells,altitude_genes_114,288.1216981132075,106,110
+adipose tissue,fibroblasts,altitude_genes_114,211.1591981132075,106,110
+adipose tissue,macrophages,altitude_genes_114,625.3298742138365,106,110
+adipose tissue,monocytes,altitude_genes_114,807.377358490566,106,110
+adipose tissue,nk-cells,altitude_genes_114,167.41084905660378,106,110
+adipose tissue,schwann cells,altitude_genes_114,433.27735849056614,106,110
+adipose tissue,smooth muscle cells,altitude_genes_114,140.36886792452827,106,110
+adipose tissue,t-cells,altitude_genes_114,240.3619946091644,106,110
+adipose tissue,adipocytes,ros_signature,62.6,11,11
+adipose tissue,b-cells,ros_signature,78.33636363636364,11,11
+adipose tissue,dendritic cells,ros_signature,52.66363636363636,11,11
+adipose tissue,fibroblasts,ros_signature,62.21590909090909,11,11
+adipose tissue,macrophages,ros_signature,175.24545454545452,11,11
+adipose tissue,monocytes,ros_signature,120.25454545454544,11,11
+adipose tissue,nk-cells,ros_signature,64.61363636363636,11,11
+adipose tissue,schwann cells,ros_signature,136.6090909090909,11,11
+adipose tissue,smooth muscle cells,ros_signature,40.61818181818182,11,11
+adipose tissue,t-cells,ros_signature,58.27272727272727,11,11
+adipose tissue,adipocytes,altitude_signature,116.91111111111113,9,9
+adipose tissue,b-cells,altitude_signature,110.33333333333334,9,9
+adipose tissue,dendritic cells,altitude_signature,92.84444444444443,9,9
+adipose tissue,fibroblasts,altitude_signature,106.99444444444444,9,9
+adipose tissue,macrophages,altitude_signature,227.52962962962965,9,9
+adipose tissue,monocytes,altitude_signature,240.5222222222222,9,9
+adipose tissue,nk-cells,altitude_signature,156.4,9,9
+adipose tissue,schwann cells,altitude_signature,235.4,9,9
+adipose tissue,smooth muscle cells,altitude_signature,80.32222222222222,9,9
+adipose tissue,t-cells,altitude_signature,166.31111111111113,9,9
+adipose tissue,adipocytes,hif_targets,125.516,50,50
+adipose tissue,b-cells,hif_targets,131.54,50,50
+adipose tissue,dendritic cells,hif_targets,181.08,50,50
+adipose tissue,fibroblasts,hif_targets,109.604,50,50
+adipose tissue,macrophages,hif_targets,212.78533333333337,50,50
+adipose tissue,monocytes,hif_targets,197.25600000000003,50,50
+adipose tissue,nk-cells,hif_targets,169.68699999999998,50,50
+adipose tissue,schwann cells,hif_targets,266.458,50,50
+adipose tissue,smooth muscle cells,hif_targets,82.098,50,50
+adipose tissue,t-cells,hif_targets,233.23228571428572,50,50
+adipose tissue,adipocytes,combined_hcc_signature,90.40526315789472,19,19
+adipose tissue,b-cells,combined_hcc_signature,97.28947368421052,19,19
+adipose tissue,dendritic cells,combined_hcc_signature,74.16842105263159,19,19
+adipose tissue,fibroblasts,combined_hcc_signature,86.00394736842105,19,19
+adipose tissue,macrophages,combined_hcc_signature,188.57368421052632,19,19
+adipose tissue,monocytes,combined_hcc_signature,173.76315789473688,19,19
+adipose tissue,nk-cells,combined_hcc_signature,111.3157894736842,19,19
+adipose tissue,schwann cells,combined_hcc_signature,175.8421052631579,19,19
+adipose tissue,smooth muscle cells,combined_hcc_signature,61.421052631578945,19,19
+adipose tissue,t-cells,combined_hcc_signature,112.41052631578948,19,19
+bone marrow,b-cells,hallmark_hypoxia,52.62068965517241,203,208
+bone marrow,erythroid cells,hallmark_hypoxia,47.6729064039409,203,208
+bone marrow,macrophages,hallmark_hypoxia,84.38768472906402,203,208
+bone marrow,plasma cells,hallmark_hypoxia,76.23497536945813,203,208
+bone marrow,t-cells,hallmark_hypoxia,66.45733990147784,203,208
+bone marrow,b-cells,altitude_genes_114,71.46792452830188,106,110
+bone marrow,erythroid cells,altitude_genes_114,738.0499999999998,106,110
+bone marrow,macrophages,altitude_genes_114,452.52358490566047,106,110
+bone marrow,plasma cells,altitude_genes_114,148.41698113207545,106,110
+bone marrow,t-cells,altitude_genes_114,78.76396226415093,106,110
+bone marrow,b-cells,ros_signature,23.895454545454548,11,11
+bone marrow,erythroid cells,ros_signature,21.090909090909093,11,11
+bone marrow,macrophages,ros_signature,105.76363636363637,11,11
+bone marrow,plasma cells,ros_signature,30.618181818181817,11,11
+bone marrow,t-cells,ros_signature,22.92727272727273,11,11
+bone marrow,b-cells,altitude_signature,55.43333333333333,9,9
+bone marrow,erythroid cells,altitude_signature,52.87777777777777,9,9
+bone marrow,macrophages,altitude_signature,154.16666666666666,9,9
+bone marrow,plasma cells,altitude_signature,106.53333333333336,9,9
+bone marrow,t-cells,altitude_signature,66.87333333333333,9,9
+bone marrow,b-cells,hif_targets,63.25999999999999,50,50
+bone marrow,erythroid cells,hif_targets,98.088,50,50
+bone marrow,macrophages,hif_targets,118.174,50,50
+bone marrow,plasma cells,hif_targets,186.166,50,50
+bone marrow,t-cells,hif_targets,85.63119999999999,50,50
+bone marrow,b-cells,combined_hcc_signature,39.873684210526314,19,19
+bone marrow,erythroid cells,combined_hcc_signature,36.98421052631579,19,19
+bone marrow,macrophages,combined_hcc_signature,110.73684210526316,19,19
+bone marrow,plasma cells,combined_hcc_signature,68.11052631578947,19,19
+bone marrow,t-cells,combined_hcc_signature,44.875789473684215,19,19
+brain,astrocytes,hallmark_hypoxia,50.33251231527094,203,208
+brain,excitatory neurons,hallmark_hypoxia,34.528268283440696,203,208
+brain,inhibitory neurons,hallmark_hypoxia,39.97301196340606,203,208
+brain,microglial cells,hallmark_hypoxia,26.77733990147783,203,208
+brain,oligodendrocyte precursor cells,hallmark_hypoxia,37.2871921182266,203,208
+brain,oligodendrocytes,hallmark_hypoxia,26.330049261083744,203,208
+brain,astrocytes,altitude_genes_114,31.964150943396223,106,110
+brain,excitatory neurons,altitude_genes_114,23.73229317851959,106,110
+brain,inhibitory neurons,altitude_genes_114,25.141509433962263,106,110
+brain,microglial cells,altitude_genes_114,28.01415094339623,106,110
+brain,oligodendrocyte precursor cells,altitude_genes_114,21.13679245283019,106,110
+brain,oligodendrocytes,altitude_genes_114,38.405188679245285,106,110
+brain,astrocytes,ros_signature,57.154545454545456,11,11
+brain,excitatory neurons,ros_signature,65.91503496503498,11,11
+brain,inhibitory neurons,ros_signature,45.855194805194806,11,11
+brain,microglial cells,ros_signature,36.50909090909091,11,11
+brain,oligodendrocyte precursor cells,ros_signature,33.53636363636364,11,11
+brain,oligodendrocytes,ros_signature,19.80909090909091,11,11
+brain,astrocytes,altitude_signature,12.4,9,9
+brain,excitatory neurons,altitude_signature,22.26025641025641,9,9
+brain,inhibitory neurons,altitude_signature,22.92857142857143,9,9
+brain,microglial cells,altitude_signature,24.15555555555555,9,9
+brain,oligodendrocyte precursor cells,altitude_signature,14.988888888888887,9,9
+brain,oligodendrocytes,altitude_signature,19.611111111111107,9,9
+brain,astrocytes,hif_targets,38.574,50,50
+brain,excitatory neurons,hif_targets,21.589307692307692,50,50
+brain,inhibitory neurons,hif_targets,23.237428571428573,50,50
+brain,microglial cells,hif_targets,26.696,50,50
+brain,oligodendrocyte precursor cells,hif_targets,18.834,50,50
+brain,oligodendrocytes,hif_targets,23.167,50,50
+brain,astrocytes,combined_hcc_signature,38.963157894736845,19,19
+brain,excitatory neurons,combined_hcc_signature,48.697165991902835,19,19
+brain,inhibitory neurons,combined_hcc_signature,37.392105263157895,19,19
+brain,microglial cells,combined_hcc_signature,32.48421052631579,19,19
+brain,oligodendrocyte precursor cells,combined_hcc_signature,26.489473684210527,19,19
+brain,oligodendrocytes,combined_hcc_signature,20.70263157894737,19,19
+breast,adipocytes,hallmark_hypoxia,131.02155172413794,203,208
+breast,breast glandular cells,hallmark_hypoxia,492.5940886699508,203,208
+breast,breast myoepithelial cells,hallmark_hypoxia,127.17733990147784,203,208
+breast,endothelial cells,hallmark_hypoxia,94.66453201970444,203,208
+breast,fibroblasts,hallmark_hypoxia,120.52528735632184,203,208
+breast,macrophages,hallmark_hypoxia,184.63743842364536,203,208
+breast,smooth muscle cells,hallmark_hypoxia,147.30443349753696,203,208
+breast,t-cells,hallmark_hypoxia,137.34729064039408,203,208
+breast,adipocytes,altitude_genes_114,187.41933962264147,106,110
+breast,breast glandular cells,altitude_genes_114,211.81738544474388,106,110
+breast,breast myoepithelial cells,altitude_genes_114,235.13018867924524,106,110
+breast,endothelial cells,altitude_genes_114,161.22075471698113,106,110
+breast,fibroblasts,altitude_genes_114,202.9254716981132,106,110
+breast,macrophages,altitude_genes_114,418.4867924528301,106,110
+breast,smooth muscle cells,altitude_genes_114,179.64999999999998,106,110
+breast,t-cells,altitude_genes_114,1997.5958490566036,106,110
+breast,adipocytes,ros_signature,39.86136363636364,11,11
+breast,breast glandular cells,ros_signature,42.710389610389605,11,11
+breast,breast myoepithelial cells,ros_signature,35.59090909090909,11,11
+breast,endothelial cells,ros_signature,40.10909090909091,11,11
+breast,fibroblasts,ros_signature,35.39393939393939,11,11
+breast,macrophages,ros_signature,96.4181818181818,11,11
+breast,smooth muscle cells,ros_signature,34.78181818181818,11,11
+breast,t-cells,ros_signature,42.36363636363637,11,11
+breast,adipocytes,altitude_signature,104.38611111111112,9,9
+breast,breast glandular cells,altitude_signature,62.2031746031746,9,9
+breast,breast myoepithelial cells,altitude_signature,51.922222222222224,9,9
+breast,endothelial cells,altitude_signature,70.38888888888889,9,9
+breast,fibroblasts,altitude_signature,78.0888888888889,9,9
+breast,macrophages,altitude_signature,136.61481481481482,9,9
+breast,smooth muscle cells,altitude_signature,87.73333333333333,9,9
+breast,t-cells,altitude_signature,133.76222222222222,9,9
+breast,adipocytes,hif_targets,93.1795,50,50
+breast,breast glandular cells,hif_targets,104.32914285714286,50,50
+breast,breast myoepithelial cells,hif_targets,148.65400000000002,50,50
+breast,endothelial cells,hif_targets,88.25000000000001,50,50
+breast,fibroblasts,hif_targets,79.27466666666666,50,50
+breast,macrophages,hif_targets,135.5206666666667,50,50
+breast,smooth muscle cells,hif_targets,93.184,50,50
+breast,t-cells,hif_targets,140.4488,50,50
+breast,adipocytes,combined_hcc_signature,71.6171052631579,19,19
+breast,breast glandular cells,combined_hcc_signature,52.88421052631579,19,19
+breast,breast myoepithelial cells,combined_hcc_signature,44.87894736842105,19,19
+breast,endothelial cells,combined_hcc_signature,56.05263157894737,19,19
+breast,fibroblasts,combined_hcc_signature,56.77543859649124,19,19
+breast,macrophages,combined_hcc_signature,108.24210526315792,19,19
+breast,smooth muscle cells,combined_hcc_signature,61.36842105263158,19,19
+breast,t-cells,combined_hcc_signature,87.79684210526317,19,19
+bronchus,basal respiratory cells,hallmark_hypoxia,229.04876847290635,203,208
+bronchus,ciliated cells,hallmark_hypoxia,111.0615763546798,203,208
+bronchus,club cells,hallmark_hypoxia,188.495960591133,203,208
+bronchus,ionocytes,hallmark_hypoxia,143.4408866995074,203,208
+bronchus,smooth muscle cells,hallmark_hypoxia,162.27635467980295,203,208
+bronchus,basal respiratory cells,altitude_genes_114,460.70716981132074,106,110
+bronchus,ciliated cells,altitude_genes_114,231.95817610062892,106,110
+bronchus,club cells,altitude_genes_114,415.884716981132,106,110
+bronchus,ionocytes,altitude_genes_114,301.2245283018868,106,110
+bronchus,smooth muscle cells,altitude_genes_114,370.1584905660377,106,110
+bronchus,basal respiratory cells,ros_signature,45.90181818181818,11,11
+bronchus,ciliated cells,ros_signature,38.560606060606055,11,11
+bronchus,club cells,ros_signature,52.36000000000001,11,11
+bronchus,ionocytes,ros_signature,49.61818181818182,11,11
+bronchus,smooth muscle cells,ros_signature,36.27272727272727,11,11
+bronchus,basal respiratory cells,altitude_signature,238.1511111111111,9,9
+bronchus,ciliated cells,altitude_signature,60.34074074074075,9,9
+bronchus,club cells,altitude_signature,209.53111111111113,9,9
+bronchus,ionocytes,altitude_signature,99.34444444444443,9,9
+bronchus,smooth muscle cells,altitude_signature,97.76666666666668,9,9
+bronchus,basal respiratory cells,hif_targets,402.7100000000001,50,50
+bronchus,ciliated cells,hif_targets,114.584,50,50
+bronchus,club cells,hif_targets,300.4012,50,50
+bronchus,ionocytes,hif_targets,181.83799999999997,50,50
+bronchus,smooth muscle cells,hif_targets,179.42000000000004,50,50
+bronchus,basal respiratory cells,combined_hcc_signature,138.86315789473682,19,19
+bronchus,ciliated cells,combined_hcc_signature,50.20701754385964,19,19
+bronchus,club cells,combined_hcc_signature,128.43157894736842,19,19
+bronchus,ionocytes,combined_hcc_signature,75.14736842105263,19,19
+bronchus,smooth muscle cells,combined_hcc_signature,67.13157894736844,19,19
+colon,distal enterocytes,hallmark_hypoxia,207.92438423645325,203,208
+colon,enteroendocrine cells,hallmark_hypoxia,161.82758620689654,203,208
+colon,intestinal goblet cells,hallmark_hypoxia,168.74778325123154,203,208
+colon,paneth cells,hallmark_hypoxia,189.52463054187191,203,208
+colon,t-cells,hallmark_hypoxia,132.42857142857142,203,208
+colon,undifferentiated cells,hallmark_hypoxia,141.5922824302135,203,208
+colon,distal enterocytes,altitude_genes_114,519.5695754716982,106,110
+colon,enteroendocrine cells,altitude_genes_114,235.3207547169811,106,110
+colon,intestinal goblet cells,altitude_genes_114,152.2047169811321,106,110
+colon,paneth cells,altitude_genes_114,338.0,106,110
+colon,t-cells,altitude_genes_114,219.1179245283019,106,110
+colon,undifferentiated cells,altitude_genes_114,251.162893081761,106,110
+colon,distal enterocytes,ros_signature,72.79545454545455,11,11
+colon,enteroendocrine cells,ros_signature,49.78181818181818,11,11
+colon,intestinal goblet cells,ros_signature,56.33636363636364,11,11
+colon,paneth cells,ros_signature,85.2,11,11
+colon,t-cells,ros_signature,56.27272727272727,11,11
+colon,undifferentiated cells,ros_signature,50.596969696969694,11,11
+colon,distal enterocytes,altitude_signature,166.0861111111111,9,9
+colon,enteroendocrine cells,altitude_signature,96.24444444444444,9,9
+colon,intestinal goblet cells,altitude_signature,81.27777777777777,9,9
+colon,paneth cells,altitude_signature,120.6222222222222,9,9
+colon,t-cells,altitude_signature,103.76666666666664,9,9
+colon,undifferentiated cells,altitude_signature,96.55555555555556,9,9
+colon,distal enterocytes,hif_targets,255.4715,50,50
+colon,enteroendocrine cells,hif_targets,191.666,50,50
+colon,intestinal goblet cells,hif_targets,135.848,50,50
+colon,paneth cells,hif_targets,191.57000000000005,50,50
+colon,t-cells,hif_targets,170.19800000000004,50,50
+colon,undifferentiated cells,hif_targets,213.98999999999995,50,50
+colon,distal enterocytes,combined_hcc_signature,118.04999999999995,19,19
+colon,enteroendocrine cells,combined_hcc_signature,73.88421052631578,19,19
+colon,intestinal goblet cells,combined_hcc_signature,70.5842105263158,19,19
+colon,paneth cells,combined_hcc_signature,105.7,19,19
+colon,t-cells,combined_hcc_signature,80.70526315789475,19,19
+colon,undifferentiated cells,combined_hcc_signature,74.39473684210526,19,19
+endometrium,ciliated cells,hallmark_hypoxia,118.53694581280789,203,208
+endometrium,endometrial stromal cells,hallmark_hypoxia,124.08214285714288,203,208
+endometrium,endothelial cells,hallmark_hypoxia,115.6972906403941,203,208
+endometrium,glandular and luminal cells,hallmark_hypoxia,186.0999552171966,203,208
+endometrium,macrophages,hallmark_hypoxia,143.0586206896552,203,208
+endometrium,smooth muscle cells,hallmark_hypoxia,98.37586206896552,203,208
+endometrium,t-cells,hallmark_hypoxia,117.52216748768473,203,208
+endometrium,ciliated cells,altitude_genes_114,142.1556603773585,106,110
+endometrium,endometrial stromal cells,altitude_genes_114,110.93596698113208,106,110
+endometrium,endothelial cells,altitude_genes_114,98.29528301886792,106,110
+endometrium,glandular and luminal cells,altitude_genes_114,194.9325042881647,106,110
+endometrium,macrophages,altitude_genes_114,260.15754716981127,106,110
+endometrium,smooth muscle cells,altitude_genes_114,88.44528301886791,106,110
+endometrium,t-cells,altitude_genes_114,106.31981132075472,106,110
+endometrium,ciliated cells,ros_signature,64.42727272727274,11,11
+endometrium,endometrial stromal cells,ros_signature,38.940909090909095,11,11
+endometrium,endothelial cells,ros_signature,47.59090909090909,11,11
+endometrium,glandular and luminal cells,ros_signature,90.44545454545454,11,11
+endometrium,macrophages,ros_signature,79.72727272727273,11,11
+endometrium,smooth muscle cells,ros_signature,32.90909090909091,11,11
+endometrium,t-cells,ros_signature,40.73636363636364,11,11
+endometrium,ciliated cells,altitude_signature,72.27777777777777,9,9
+endometrium,endometrial stromal cells,altitude_signature,80.88888888888889,9,9
+endometrium,endothelial cells,altitude_signature,89.77222222222223,9,9
+endometrium,glandular and luminal cells,altitude_signature,124.90707070707072,9,9
+endometrium,macrophages,altitude_signature,134.26666666666668,9,9
+endometrium,smooth muscle cells,altitude_signature,73.3,9,9
+endometrium,t-cells,altitude_signature,111.24444444444444,9,9
+endometrium,ciliated cells,hif_targets,80.64600000000002,50,50
+endometrium,endometrial stromal cells,hif_targets,78.0305,50,50
+endometrium,endothelial cells,hif_targets,83.861,50,50
+endometrium,glandular and luminal cells,hif_targets,141.94927272727273,50,50
+endometrium,macrophages,hif_targets,105.122,50,50
+endometrium,smooth muscle cells,hif_targets,65.756,50,50
+endometrium,t-cells,hif_targets,93.666,50,50
+endometrium,ciliated cells,combined_hcc_signature,69.52105263157894,19,19
+endometrium,endometrial stromal cells,combined_hcc_signature,60.07368421052632,19,19
+endometrium,endothelial cells,combined_hcc_signature,66.93947368421053,19,19
+endometrium,glandular and luminal cells,combined_hcc_signature,108.45933014354064,19,19
+endometrium,macrophages,combined_hcc_signature,106.48947368421052,19,19
+endometrium,smooth muscle cells,combined_hcc_signature,53.51052631578948,19,19
+endometrium,t-cells,combined_hcc_signature,76.00526315789475,19,19
+esophagus,b-cells,hallmark_hypoxia,108.84532019704432,203,208
+esophagus,basal squamous epithelial cells,hallmark_hypoxia,158.69802955665023,203,208
+esophagus,endothelial cells,hallmark_hypoxia,120.43522167487686,203,208
+esophagus,fibroblasts,hallmark_hypoxia,150.40213464696222,203,208
+esophagus,macrophages,hallmark_hypoxia,160.10591133004925,203,208
+esophagus,plasma cells,hallmark_hypoxia,135.61133004926108,203,208
+esophagus,schwann cells,hallmark_hypoxia,94.25862068965516,203,208
+esophagus,smooth muscle cells,hallmark_hypoxia,254.7536945812808,203,208
+esophagus,squamous epithelial cells,hallmark_hypoxia,198.8351395730706,203,208
+esophagus,t-cells,hallmark_hypoxia,169.1472906403941,203,208
+esophagus,b-cells,altitude_genes_114,135.3122641509434,106,110
+esophagus,basal squamous epithelial cells,altitude_genes_114,168.7688679245283,106,110
+esophagus,endothelial cells,altitude_genes_114,132.8075471698113,106,110
+esophagus,fibroblasts,altitude_genes_114,235.58553459119497,106,110
+esophagus,macrophages,altitude_genes_114,410.6377358490566,106,110
+esophagus,plasma cells,altitude_genes_114,162.36415094339625,106,110
+esophagus,schwann cells,altitude_genes_114,85.79245283018868,106,110
+esophagus,smooth muscle cells,altitude_genes_114,158.9462264150943,106,110
+esophagus,squamous epithelial cells,altitude_genes_114,203.52641509433963,106,110
+esophagus,t-cells,altitude_genes_114,156.39245283018866,106,110
+esophagus,b-cells,ros_signature,46.66363636363636,11,11
+esophagus,basal squamous epithelial cells,ros_signature,79.35454545454546,11,11
+esophagus,endothelial cells,ros_signature,57.40909090909091,11,11
+esophagus,fibroblasts,ros_signature,102.53030303030305,11,11
+esophagus,macrophages,ros_signature,79.06363636363636,11,11
+esophagus,plasma cells,ros_signature,104.43636363636364,11,11
+esophagus,schwann cells,ros_signature,57.73636363636364,11,11
+esophagus,smooth muscle cells,ros_signature,62.67272727272727,11,11
+esophagus,squamous epithelial cells,ros_signature,77.56363636363636,11,11
+esophagus,t-cells,ros_signature,46.90909090909091,11,11
+esophagus,b-cells,altitude_signature,73.42222222222222,9,9
+esophagus,basal squamous epithelial cells,altitude_signature,81.72222222222223,9,9
+esophagus,endothelial cells,altitude_signature,59.477777777777774,9,9
+esophagus,fibroblasts,altitude_signature,55.25925925925926,9,9
+esophagus,macrophages,altitude_signature,102.88888888888889,9,9
+esophagus,plasma cells,altitude_signature,72.1888888888889,9,9
+esophagus,schwann cells,altitude_signature,26.633333333333336,9,9
+esophagus,smooth muscle cells,altitude_signature,74.73333333333332,9,9
+esophagus,squamous epithelial cells,altitude_signature,84.32962962962964,9,9
+esophagus,t-cells,altitude_signature,84.0888888888889,9,9
+esophagus,b-cells,hif_targets,126.732,50,50
+esophagus,basal squamous epithelial cells,hif_targets,186.586,50,50
+esophagus,endothelial cells,hif_targets,111.589,50,50
+esophagus,fibroblasts,hif_targets,113.68266666666666,50,50
+esophagus,macrophages,hif_targets,134.118,50,50
+esophagus,plasma cells,hif_targets,154.594,50,50
+esophagus,schwann cells,hif_targets,57.51200000000001,50,50
+esophagus,smooth muscle cells,hif_targets,124.3,50,50
+esophagus,squamous epithelial cells,hif_targets,220.68733333333333,50,50
+esophagus,t-cells,hif_targets,212.056,50,50
+esophagus,b-cells,combined_hcc_signature,60.86315789473684,19,19
+esophagus,basal squamous epithelial cells,combined_hcc_signature,84.0578947368421,19,19
+esophagus,endothelial cells,combined_hcc_signature,60.87368421052632,19,19
+esophagus,fibroblasts,combined_hcc_signature,83.52280701754387,19,19
+esophagus,macrophages,combined_hcc_signature,85.85789473684208,19,19
+esophagus,plasma cells,combined_hcc_signature,94.65789473684212,19,19
+esophagus,schwann cells,combined_hcc_signature,45.41052631578947,19,19
+esophagus,smooth muscle cells,combined_hcc_signature,71.17894736842105,19,19
+esophagus,squamous epithelial cells,combined_hcc_signature,84.57719298245613,19,19
+esophagus,t-cells,combined_hcc_signature,66.98947368421052,19,19
+eye,bipolar cells,hallmark_hypoxia,47.91133004926108,203,208
+eye,cone photoreceptor cells,hallmark_hypoxia,64.89261083743843,203,208
+eye,horizontal cells,hallmark_hypoxia,43.77635467980296,203,208
+eye,muller glia cells,hallmark_hypoxia,131.53251231527094,203,208
+eye,rod photoreceptor cells,hallmark_hypoxia,56.58292282430213,203,208
+eye,bipolar cells,altitude_genes_114,86.20597484276729,106,110
+eye,cone photoreceptor cells,altitude_genes_114,117.90566037735849,106,110
+eye,horizontal cells,altitude_genes_114,70.17735849056604,106,110
+eye,muller glia cells,altitude_genes_114,303.52665094339625,106,110
+eye,rod photoreceptor cells,altitude_genes_114,121.2320754716981,106,110
+eye,bipolar cells,ros_signature,16.542424242424243,11,11
+eye,cone photoreceptor cells,ros_signature,15.145454545454548,11,11
+eye,horizontal cells,ros_signature,16.918181818181818,11,11
+eye,muller glia cells,ros_signature,28.24545454545455,11,11
+eye,rod photoreceptor cells,ros_signature,17.415151515151514,11,11
+eye,bipolar cells,altitude_signature,87.41851851851851,9,9
+eye,cone photoreceptor cells,altitude_signature,103.08888888888887,9,9
+eye,horizontal cells,altitude_signature,52.111111111111114,9,9
+eye,muller glia cells,altitude_signature,59.22222222222221,9,9
+eye,rod photoreceptor cells,altitude_signature,68.48518518518519,9,9
+eye,bipolar cells,hif_targets,93.65933333333334,50,50
+eye,cone photoreceptor cells,hif_targets,136.926,50,50
+eye,horizontal cells,hif_targets,87.906,50,50
+eye,muller glia cells,hif_targets,222.128,50,50
+eye,rod photoreceptor cells,hif_targets,85.43733333333334,50,50
+eye,bipolar cells,combined_hcc_signature,50.93333333333334,19,19
+eye,cone photoreceptor cells,combined_hcc_signature,57.599999999999994,19,19
+eye,horizontal cells,combined_hcc_signature,34.44736842105262,19,19
+eye,muller glia cells,combined_hcc_signature,44.13421052631579,19,19
+eye,rod photoreceptor cells,combined_hcc_signature,42.51578947368421,19,19
+fallopian tube,ciliated cells,hallmark_hypoxia,104.87011494252872,203,208
+fallopian tube,endothelial cells,hallmark_hypoxia,166.05467980295566,203,208
+fallopian tube,fibroblasts,hallmark_hypoxia,200.21133004926105,203,208
+fallopian tube,granulocytes,hallmark_hypoxia,125.60344827586206,203,208
+fallopian tube,lymphatic endothelial cells,hallmark_hypoxia,149.51945812807884,203,208
+fallopian tube,macrophages,hallmark_hypoxia,251.1871921182266,203,208
+fallopian tube,neutrophils,hallmark_hypoxia,222.3152709359606,203,208
+fallopian tube,plasma cells,hallmark_hypoxia,151.2536945812808,203,208
+fallopian tube,secretory cells,hallmark_hypoxia,115.18509852216748,203,208
+fallopian tube,smooth muscle cells,hallmark_hypoxia,185.9927750410509,203,208
+fallopian tube,t-cells,hallmark_hypoxia,163.0435960591133,203,208
+fallopian tube,ciliated cells,altitude_genes_114,192.04119496855344,106,110
+fallopian tube,endothelial cells,altitude_genes_114,157.15849056603773,106,110
+fallopian tube,fibroblasts,altitude_genes_114,183.79323899371067,106,110
+fallopian tube,granulocytes,altitude_genes_114,400.16603773584905,106,110
+fallopian tube,lymphatic endothelial cells,altitude_genes_114,131.39292452830188,106,110
+fallopian tube,macrophages,altitude_genes_114,711.6778301886794,106,110
+fallopian tube,neutrophils,altitude_genes_114,742.5358490566038,106,110
+fallopian tube,plasma cells,altitude_genes_114,143.64528301886793,106,110
+fallopian tube,secretory cells,altitude_genes_114,150.28490566037735,106,110
+fallopian tube,smooth muscle cells,altitude_genes_114,155.9672955974843,106,110
+fallopian tube,t-cells,altitude_genes_114,216.39316037735847,106,110
+fallopian tube,ciliated cells,ros_signature,36.809090909090905,11,11
+fallopian tube,endothelial cells,ros_signature,50.46363636363637,11,11
+fallopian tube,fibroblasts,ros_signature,51.46515151515152,11,11
+fallopian tube,granulocytes,ros_signature,128.65454545454543,11,11
+fallopian tube,lymphatic endothelial cells,ros_signature,52.23181818181818,11,11
+fallopian tube,macrophages,ros_signature,202.81363636363633,11,11
+fallopian tube,neutrophils,ros_signature,156.99090909090907,11,11
+fallopian tube,plasma cells,ros_signature,81.70909090909092,11,11
+fallopian tube,secretory cells,ros_signature,46.94318181818182,11,11
+fallopian tube,smooth muscle cells,ros_signature,46.775757575757574,11,11
+fallopian tube,t-cells,ros_signature,45.08636363636364,11,11
+fallopian tube,ciliated cells,altitude_signature,66.8037037037037,9,9
+fallopian tube,endothelial cells,altitude_signature,145.64444444444447,9,9
+fallopian tube,fibroblasts,altitude_signature,132.62592592592594,9,9
+fallopian tube,granulocytes,altitude_signature,135.5666666666667,9,9
+fallopian tube,lymphatic endothelial cells,altitude_signature,111.5,9,9
+fallopian tube,macrophages,altitude_signature,266.3277777777778,9,9
+fallopian tube,neutrophils,altitude_signature,182.05555555555557,9,9
+fallopian tube,plasma cells,altitude_signature,123.7,9,9
+fallopian tube,secretory cells,altitude_signature,84.08888888888889,9,9
+fallopian tube,smooth muscle cells,altitude_signature,126.05555555555551,9,9
+fallopian tube,t-cells,altitude_signature,145.65833333333333,9,9
+fallopian tube,ciliated cells,hif_targets,71.49466666666666,50,50
+fallopian tube,endothelial cells,hif_targets,140.614,50,50
+fallopian tube,fibroblasts,hif_targets,114.597,50,50
+fallopian tube,granulocytes,hif_targets,114.89999999999998,50,50
+fallopian tube,lymphatic endothelial cells,hif_targets,91.051,50,50
+fallopian tube,macrophages,hif_targets,193.013,50,50
+fallopian tube,neutrophils,hif_targets,184.96,50,50
+fallopian tube,plasma cells,hif_targets,102.902,50,50
+fallopian tube,secretory cells,hif_targets,108.0995,50,50
+fallopian tube,smooth muscle cells,hif_targets,110.46733333333336,50,50
+fallopian tube,t-cells,hif_targets,173.1405,50,50
+fallopian tube,ciliated cells,combined_hcc_signature,51.72807017543859,19,19
+fallopian tube,endothelial cells,combined_hcc_signature,97.1,19,19
+fallopian tube,fibroblasts,combined_hcc_signature,91.4298245614035,19,19
+fallopian tube,granulocytes,combined_hcc_signature,138.39473684210526,19,19
+fallopian tube,lymphatic endothelial cells,combined_hcc_signature,82.10526315789471,19,19
+fallopian tube,macrophages,combined_hcc_signature,204.15,19,19
+fallopian tube,neutrophils,combined_hcc_signature,175.77894736842106,19,19
+fallopian tube,plasma cells,combined_hcc_signature,105.76315789473684,19,19
+fallopian tube,secretory cells,combined_hcc_signature,66.77631578947367,19,19
+fallopian tube,smooth muscle cells,combined_hcc_signature,86.26666666666665,19,19
+fallopian tube,t-cells,combined_hcc_signature,94.7763157894737,19,19
+heart muscle,cardiomyocytes,hallmark_hypoxia,94.04354679802954,203,208
+heart muscle,endothelial cells,hallmark_hypoxia,69.6192118226601,203,208
+heart muscle,fibroblasts,hallmark_hypoxia,65.05418719211822,203,208
+heart muscle,smooth muscle cells,hallmark_hypoxia,67.29458128078818,203,208
+heart muscle,cardiomyocytes,altitude_genes_114,119.8277358490566,106,110
+heart muscle,endothelial cells,altitude_genes_114,79.76981132075473,106,110
+heart muscle,fibroblasts,altitude_genes_114,96.0764150943396,106,110
+heart muscle,smooth muscle cells,altitude_genes_114,84.14339622641508,106,110
+heart muscle,cardiomyocytes,ros_signature,31.272727272727273,11,11
+heart muscle,endothelial cells,ros_signature,23.204545454545453,11,11
+heart muscle,fibroblasts,ros_signature,26.672727272727276,11,11
+heart muscle,smooth muscle cells,ros_signature,23.563636363636363,11,11
+heart muscle,cardiomyocytes,altitude_signature,61.857777777777784,9,9
+heart muscle,endothelial cells,altitude_signature,54.633333333333326,9,9
+heart muscle,fibroblasts,altitude_signature,59.94444444444444,9,9
+heart muscle,smooth muscle cells,altitude_signature,56.57777777777778,9,9
+heart muscle,cardiomyocytes,hif_targets,81.5292,50,50
+heart muscle,endothelial cells,hif_targets,59.411,50,50
+heart muscle,fibroblasts,hif_targets,57.152,50,50
+heart muscle,smooth muscle cells,hif_targets,47.822,50,50
+heart muscle,cardiomyocytes,combined_hcc_signature,47.33789473684211,19,19
+heart muscle,endothelial cells,combined_hcc_signature,39.26052631578948,19,19
+heart muscle,fibroblasts,combined_hcc_signature,43.757894736842104,19,19
+heart muscle,smooth muscle cells,combined_hcc_signature,40.21578947368421,19,19
+kidney,b-cells,hallmark_hypoxia,62.937931034482766,203,208
+kidney,collecting duct cells,hallmark_hypoxia,73.47241379310344,203,208
+kidney,distal tubular cells,hallmark_hypoxia,97.45615763546796,203,208
+kidney,macrophages,hallmark_hypoxia,161.6605911330049,203,208
+kidney,proximal tubular cells,hallmark_hypoxia,260.11933497536944,203,208
+kidney,t-cells,hallmark_hypoxia,94.93694581280788,203,208
+kidney,b-cells,altitude_genes_114,132.4018867924528,106,110
+kidney,collecting duct cells,altitude_genes_114,126.0622641509434,106,110
+kidney,distal tubular cells,altitude_genes_114,361.04433962264153,106,110
+kidney,macrophages,altitude_genes_114,739.295283018868,106,110
+kidney,proximal tubular cells,altitude_genes_114,959.2979952830188,106,110
+kidney,t-cells,altitude_genes_114,148.91698113207548,106,110
+kidney,b-cells,ros_signature,17.018181818181816,11,11
+kidney,collecting duct cells,ros_signature,23.172727272727272,11,11
+kidney,distal tubular cells,ros_signature,32.972727272727276,11,11
+kidney,macrophages,ros_signature,108.2,11,11
+kidney,proximal tubular cells,ros_signature,97.2556818181818,11,11
+kidney,t-cells,ros_signature,24.91818181818182,11,11
+kidney,b-cells,altitude_signature,76.26666666666667,9,9
+kidney,collecting duct cells,altitude_signature,70.8777777777778,9,9
+kidney,distal tubular cells,altitude_signature,84.01111111111112,9,9
+kidney,macrophages,altitude_signature,211.9,9,9
+kidney,proximal tubular cells,altitude_signature,137.19583333333333,9,9
+kidney,t-cells,altitude_signature,116.35555555555554,9,9
+kidney,b-cells,hif_targets,72.696,50,50
+kidney,collecting duct cells,hif_targets,110.274,50,50
+kidney,distal tubular cells,hif_targets,175.98199999999997,50,50
+kidney,macrophages,hif_targets,160.33,50,50
+kidney,proximal tubular cells,hif_targets,267.64575,50,50
+kidney,t-cells,hif_targets,100.558,50,50
+kidney,b-cells,combined_hcc_signature,45.43157894736842,19,19
+kidney,collecting duct cells,combined_hcc_signature,46.78421052631578,19,19
+kidney,distal tubular cells,combined_hcc_signature,58.07368421052632,19,19
+kidney,macrophages,combined_hcc_signature,138.61052631578946,19,19
+kidney,proximal tubular cells,combined_hcc_signature,113.23881578947368,19,19
+kidney,t-cells,combined_hcc_signature,69.02631578947367,19,19
+liver,b-cells,hallmark_hypoxia,102.4822660098522,203,208
+liver,cholangiocytes,hallmark_hypoxia,88.00935960591131,203,208
+liver,endothelial cells,hallmark_hypoxia,91.69901477832514,203,208
+liver,erythroid cells,hallmark_hypoxia,50.57093596059113,203,208
+liver,fibroblasts,hallmark_hypoxia,60.3231527093596,203,208
+liver,hepatocytes,hallmark_hypoxia,247.69871921182263,203,208
+liver,kupffer cells,hallmark_hypoxia,121.35467980295566,203,208
+liver,plasma cells,hallmark_hypoxia,99.68275862068968,203,208
+liver,smooth muscle cells,hallmark_hypoxia,91.335960591133,203,208
+liver,t-cells,hallmark_hypoxia,116.44458128078816,203,208
+liver,b-cells,altitude_genes_114,180.76509433962264,106,110
+liver,cholangiocytes,altitude_genes_114,170.80283018867922,106,110
+liver,endothelial cells,altitude_genes_114,157.86509433962266,106,110
+liver,erythroid cells,altitude_genes_114,6848.219811320755,106,110
+liver,fibroblasts,altitude_genes_114,149.8622641509434,106,110
+liver,hepatocytes,altitude_genes_114,599.2943396226414,106,110
+liver,kupffer cells,altitude_genes_114,729.233254716981,106,110
+liver,plasma cells,altitude_genes_114,207.10377358490567,106,110
+liver,smooth muscle cells,altitude_genes_114,179.1632075471698,106,110
+liver,t-cells,altitude_genes_114,120.57146226415097,106,110
+liver,b-cells,ros_signature,21.518181818181816,11,11
+liver,cholangiocytes,ros_signature,45.60909090909091,11,11
+liver,endothelial cells,ros_signature,31.73636363636364,11,11
+liver,erythroid cells,ros_signature,28.609090909090913,11,11
+liver,fibroblasts,ros_signature,28.136363636363637,11,11
+liver,hepatocytes,ros_signature,52.59818181818182,11,11
+liver,kupffer cells,ros_signature,106.76818181818182,11,11
+liver,plasma cells,ros_signature,28.163636363636364,11,11
+liver,smooth muscle cells,ros_signature,37.481818181818184,11,11
+liver,t-cells,ros_signature,26.393181818181823,11,11
+liver,b-cells,altitude_signature,74.58888888888889,9,9
+liver,cholangiocytes,altitude_signature,236.77777777777777,9,9
+liver,endothelial cells,altitude_signature,108.33333333333331,9,9
+liver,erythroid cells,altitude_signature,53.599999999999994,9,9
+liver,fibroblasts,altitude_signature,58.64444444444444,9,9
+liver,hepatocytes,altitude_signature,469.9933333333334,9,9
+liver,kupffer cells,altitude_signature,201.73888888888888,9,9
+liver,plasma cells,altitude_signature,152.54444444444442,9,9
+liver,smooth muscle cells,altitude_signature,71.12222222222222,9,9
+liver,t-cells,altitude_signature,91.5138888888889,9,9
+liver,b-cells,hif_targets,90.616,50,50
+liver,cholangiocytes,hif_targets,74.702,50,50
+liver,endothelial cells,hif_targets,114.098,50,50
+liver,erythroid cells,hif_targets,76.92,50,50
+liver,fibroblasts,hif_targets,70.92,50,50
+liver,hepatocytes,hif_targets,139.1404,50,50
+liver,kupffer cells,hif_targets,122.11649999999996,50,50
+liver,plasma cells,hif_targets,189.06,50,50
+liver,smooth muscle cells,hif_targets,96.846,50,50
+liver,t-cells,hif_targets,107.8205,50,50
+liver,b-cells,combined_hcc_signature,47.27894736842106,19,19
+liver,cholangiocytes,combined_hcc_signature,137.96315789473684,19,19
+liver,endothelial cells,combined_hcc_signature,68.49473684210527,19,19
+liver,erythroid cells,combined_hcc_signature,41.21578947368422,19,19
+liver,fibroblasts,combined_hcc_signature,42.69473684210527,19,19
+liver,hepatocytes,combined_hcc_signature,251.8431578947369,19,19
+liver,kupffer cells,combined_hcc_signature,125.45,19,19
+liver,plasma cells,combined_hcc_signature,87.95789473684209,19,19
+liver,smooth muscle cells,combined_hcc_signature,54.56315789473685,19,19
+liver,t-cells,combined_hcc_signature,58.38421052631579,19,19
+lung,alveolar cells type 1,hallmark_hypoxia,115.4933497536946,203,208
+lung,alveolar cells type 2,hallmark_hypoxia,133.46576354679803,203,208
+lung,b-cells,hallmark_hypoxia,91.07093596059114,203,208
+lung,ciliated cells,hallmark_hypoxia,66.21822660098522,203,208
+lung,club cells,hallmark_hypoxia,114.91625615763547,203,208
+lung,endothelial cells,hallmark_hypoxia,160.5495566502463,203,208
+lung,fibroblasts,hallmark_hypoxia,162.1852216748768,203,208
+lung,granulocytes,hallmark_hypoxia,132.32463054187193,203,208
+lung,macrophages,hallmark_hypoxia,149.66622097114708,203,208
+lung,smooth muscle cells,hallmark_hypoxia,148.90344827586205,203,208
+lung,t-cells,hallmark_hypoxia,117.84630541871924,203,208
+lung,alveolar cells type 1,altitude_genes_114,145.0617924528302,106,110
+lung,alveolar cells type 2,altitude_genes_114,389.9794811320754,106,110
+lung,b-cells,altitude_genes_114,140.5641509433962,106,110
+lung,ciliated cells,altitude_genes_114,153.0679245283019,106,110
+lung,club cells,altitude_genes_114,194.8943396226415,106,110
+lung,endothelial cells,altitude_genes_114,175.78377358490567,106,110
+lung,fibroblasts,altitude_genes_114,218.20377358490563,106,110
+lung,granulocytes,altitude_genes_114,362.66698113207553,106,110
+lung,macrophages,altitude_genes_114,1119.0334231805932,106,110
+lung,smooth muscle cells,altitude_genes_114,133.17264150943396,106,110
+lung,t-cells,altitude_genes_114,128.6641509433962,106,110
+lung,alveolar cells type 1,ros_signature,70.21818181818182,11,11
+lung,alveolar cells type 2,ros_signature,99.00454545454544,11,11
+lung,b-cells,ros_signature,33.41818181818182,11,11
+lung,ciliated cells,ros_signature,37.71818181818182,11,11
+lung,club cells,ros_signature,53.74545454545455,11,11
+lung,endothelial cells,ros_signature,53.90909090909091,11,11
+lung,fibroblasts,ros_signature,70.39090909090909,11,11
+lung,granulocytes,ros_signature,95.94545454545457,11,11
+lung,macrophages,ros_signature,157.05974025974024,11,11
+lung,smooth muscle cells,ros_signature,38.59090909090909,11,11
+lung,t-cells,ros_signature,32.190909090909095,11,11
+lung,alveolar cells type 1,altitude_signature,103.9111111111111,9,9
+lung,alveolar cells type 2,altitude_signature,102.01944444444445,9,9
+lung,b-cells,altitude_signature,67.53333333333333,9,9
+lung,ciliated cells,altitude_signature,37.36666666666666,9,9
+lung,club cells,altitude_signature,60.45555555555555,9,9
+lung,endothelial cells,altitude_signature,91.23111111111112,9,9
+lung,fibroblasts,altitude_signature,119.59999999999998,9,9
+lung,granulocytes,altitude_signature,84.3777777777778,9,9
+lung,macrophages,altitude_signature,156.99365079365077,9,9
+lung,smooth muscle cells,altitude_signature,71.72222222222223,9,9
+lung,t-cells,altitude_signature,87.25555555555555,9,9
+lung,alveolar cells type 1,hif_targets,115.443,50,50
+lung,alveolar cells type 2,hif_targets,113.95749999999998,50,50
+lung,b-cells,hif_targets,88.07599999999998,50,50
+lung,ciliated cells,hif_targets,37.659,50,50
+lung,club cells,hif_targets,86.01,50,50
+lung,endothelial cells,hif_targets,117.044,50,50
+lung,fibroblasts,hif_targets,121.412,50,50
+lung,granulocytes,hif_targets,93.478,50,50
+lung,macrophages,hif_targets,128.9965714285714,50,50
+lung,smooth muscle cells,hif_targets,80.13599999999998,50,50
+lung,t-cells,hif_targets,101.801,50,50
+lung,alveolar cells type 1,combined_hcc_signature,88.97631578947369,19,19
+lung,alveolar cells type 2,combined_hcc_signature,100.25000000000004,19,19
+lung,b-cells,combined_hcc_signature,50.8421052631579,19,19
+lung,ciliated cells,combined_hcc_signature,39.24210526315789,19,19
+lung,club cells,combined_hcc_signature,58.83157894736843,19,19
+lung,endothelial cells,combined_hcc_signature,73.60947368421051,19,19
+lung,fibroblasts,combined_hcc_signature,95.6684210526316,19,19
+lung,granulocytes,combined_hcc_signature,95.06315789473685,19,19
+lung,macrophages,combined_hcc_signature,148.17368421052632,19,19
+lung,smooth muscle cells,combined_hcc_signature,55.942105263157885,19,19
+lung,t-cells,combined_hcc_signature,59.307894736842115,19,19
+lymph node,b-cells,hallmark_hypoxia,124.61674876847292,203,208
+lymph node,mixed cell types,hallmark_hypoxia,87.84532019704433,203,208
+lymph node,t-cells,hallmark_hypoxia,111.5216748768473,203,208
+lymph node,b-cells,altitude_genes_114,151.29213836477987,106,110
+lymph node,mixed cell types,altitude_genes_114,128.8132075471698,106,110
+lymph node,t-cells,altitude_genes_114,127.22704402515724,106,110
+lymph node,b-cells,ros_signature,58.560606060606055,11,11
+lymph node,mixed cell types,ros_signature,67.94545454545455,11,11
+lymph node,t-cells,ros_signature,34.348484848484844,11,11
+lymph node,b-cells,altitude_signature,81.55555555555556,9,9
+lymph node,mixed cell types,altitude_signature,78.64444444444445,9,9
+lymph node,t-cells,altitude_signature,91.8074074074074,9,9
+lymph node,b-cells,hif_targets,160.196,50,50
+lymph node,mixed cell types,hif_targets,117.868,50,50
+lymph node,t-cells,hif_targets,159.73000000000002,50,50
+lymph node,b-cells,combined_hcc_signature,72.23859649122807,19,19
+lymph node,mixed cell types,combined_hcc_signature,75.96315789473685,19,19
+lymph node,t-cells,combined_hcc_signature,63.34736842105264,19,19
+ovary,endothelial cells,hallmark_hypoxia,122.5768472906404,203,208
+ovary,granulosa cells,hallmark_hypoxia,107.771921182266,203,208
+ovary,lymphatic endothelial cells,hallmark_hypoxia,71.89211822660099,203,208
+ovary,mixed immune cells,hallmark_hypoxia,172.29802955665025,203,208
+ovary,oocytes,hallmark_hypoxia,42.62216748768473,203,208
+ovary,ovarian stromal cells,hallmark_hypoxia,140.5089217296114,203,208
+ovary,smooth muscle cells,hallmark_hypoxia,177.52758620689656,203,208
+ovary,endothelial cells,altitude_genes_114,116.6198113207547,106,110
+ovary,granulosa cells,altitude_genes_114,111.88867924528302,106,110
+ovary,lymphatic endothelial cells,altitude_genes_114,99.64150943396228,106,110
+ovary,mixed immune cells,altitude_genes_114,217.4858490566038,106,110
+ovary,oocytes,altitude_genes_114,96.6433962264151,106,110
+ovary,ovarian stromal cells,altitude_genes_114,154.5442348008386,106,110
+ovary,smooth muscle cells,altitude_genes_114,142.32201257861635,106,110
+ovary,endothelial cells,ros_signature,33.31818181818182,11,11
+ovary,granulosa cells,ros_signature,40.14545454545455,11,11
+ovary,lymphatic endothelial cells,ros_signature,27.781818181818185,11,11
+ovary,mixed immune cells,ros_signature,49.51818181818182,11,11
+ovary,oocytes,ros_signature,55.08181818181818,11,11
+ovary,ovarian stromal cells,ros_signature,43.9959595959596,11,11
+ovary,smooth muscle cells,ros_signature,31.93939393939394,11,11
+ovary,endothelial cells,altitude_signature,58.58888888888888,9,9
+ovary,granulosa cells,altitude_signature,50.13333333333334,9,9
+ovary,lymphatic endothelial cells,altitude_signature,43.65555555555555,9,9
+ovary,mixed immune cells,altitude_signature,86.34444444444445,9,9
+ovary,oocytes,altitude_signature,76.3777777777778,9,9
+ovary,ovarian stromal cells,altitude_signature,51.31111111111111,9,9
+ovary,smooth muscle cells,altitude_signature,62.61851851851853,9,9
+ovary,endothelial cells,hif_targets,77.79399999999998,50,50
+ovary,granulosa cells,hif_targets,73.09200000000001,50,50
+ovary,lymphatic endothelial cells,hif_targets,60.882,50,50
+ovary,mixed immune cells,hif_targets,149.07399999999998,50,50
+ovary,oocytes,hif_targets,76.73599999999999,50,50
+ovary,ovarian stromal cells,hif_targets,86.34800000000001,50,50
+ovary,smooth muscle cells,hif_targets,84.20266666666666,50,50
+ovary,endothelial cells,combined_hcc_signature,45.48947368421052,19,19
+ovary,granulosa cells,combined_hcc_signature,42.468421052631584,19,19
+ovary,lymphatic endothelial cells,combined_hcc_signature,36.473684210526315,19,19
+ovary,mixed immune cells,combined_hcc_signature,65.1263157894737,19,19
+ovary,oocytes,combined_hcc_signature,66.78947368421052,19,19
+ovary,ovarian stromal cells,combined_hcc_signature,44.367836257309946,19,19
+ovary,smooth muscle cells,combined_hcc_signature,47.65438596491229,19,19
+pancreas,ductal cells,hallmark_hypoxia,156.9009852216749,203,208
+pancreas,endothelial cells,hallmark_hypoxia,106.78522167487684,203,208
+pancreas,exocrine glandular cells,hallmark_hypoxia,124.77320197044334,203,208
+pancreas,fibroblasts,hallmark_hypoxia,232.48128078817732,203,208
+pancreas,macrophages,hallmark_hypoxia,165.7733990147783,203,208
+pancreas,mixed cell types,hallmark_hypoxia,246.583579638752,203,208
+pancreas,mixed immune cells,hallmark_hypoxia,293.79802955665025,203,208
+pancreas,pancreatic endocrine cells,hallmark_hypoxia,161.04679802955664,203,208
+pancreas,ductal cells,altitude_genes_114,284.55509433962266,106,110
+pancreas,endothelial cells,altitude_genes_114,209.7754716981132,106,110
+pancreas,exocrine glandular cells,altitude_genes_114,301.99528301886795,106,110
+pancreas,fibroblasts,altitude_genes_114,443.83113207547166,106,110
+pancreas,macrophages,altitude_genes_114,1507.0377358490566,106,110
+pancreas,mixed cell types,altitude_genes_114,413.62484276729566,106,110
+pancreas,mixed immune cells,altitude_genes_114,1313.9349056603774,106,110
+pancreas,pancreatic endocrine cells,altitude_genes_114,429.4962264150943,106,110
+pancreas,ductal cells,ros_signature,94.57090909090908,11,11
+pancreas,endothelial cells,ros_signature,88.37272727272726,11,11
+pancreas,exocrine glandular cells,ros_signature,118.79636363636364,11,11
+pancreas,fibroblasts,ros_signature,94.25454545454546,11,11
+pancreas,macrophages,ros_signature,176.22727272727272,11,11
+pancreas,mixed cell types,ros_signature,69.27575757575757,11,11
+pancreas,mixed immune cells,ros_signature,159.5090909090909,11,11
+pancreas,pancreatic endocrine cells,ros_signature,96.01818181818182,11,11
+pancreas,ductal cells,altitude_signature,205.5111111111111,9,9
+pancreas,endothelial cells,altitude_signature,132.42222222222222,9,9
+pancreas,exocrine glandular cells,altitude_signature,165.7711111111111,9,9
+pancreas,fibroblasts,altitude_signature,295.23333333333335,9,9
+pancreas,macrophages,altitude_signature,206.46666666666664,9,9
+pancreas,mixed cell types,altitude_signature,409.2444444444445,9,9
+pancreas,mixed immune cells,altitude_signature,324.16666666666663,9,9
+pancreas,pancreatic endocrine cells,altitude_signature,227.33333333333337,9,9
+pancreas,ductal cells,hif_targets,290.142,50,50
+pancreas,endothelial cells,hif_targets,217.16600000000005,50,50
+pancreas,exocrine glandular cells,hif_targets,190.196,50,50
+pancreas,fibroblasts,hif_targets,480.58399999999995,50,50
+pancreas,macrophages,hif_targets,274.63,50,50
+pancreas,mixed cell types,hif_targets,431.92466666666667,50,50
+pancreas,mixed immune cells,hif_targets,301.298,50,50
+pancreas,pancreatic endocrine cells,hif_targets,323.37399999999997,50,50
+pancreas,ductal cells,combined_hcc_signature,151.61263157894734,19,19
+pancreas,endothelial cells,combined_hcc_signature,105.17894736842103,19,19
+pancreas,exocrine glandular cells,combined_hcc_signature,146.92736842105262,19,19
+pancreas,fibroblasts,combined_hcc_signature,182.62105263157895,19,19
+pancreas,macrophages,combined_hcc_signature,185.43684210526317,19,19
+pancreas,mixed cell types,combined_hcc_signature,233.7263157894737,19,19
+pancreas,mixed immune cells,combined_hcc_signature,230.95789473684204,19,19
+pancreas,pancreatic endocrine cells,combined_hcc_signature,160.23684210526312,19,19
+pbmc,b-cells,hallmark_hypoxia,56.387192118226594,203,208
+pbmc,dendritic cells,hallmark_hypoxia,50.03103448275862,203,208
+pbmc,macrophages,hallmark_hypoxia,102.3886699507389,203,208
+pbmc,monocytes,hallmark_hypoxia,88.33497536945812,203,208
+pbmc,nk-cells,hallmark_hypoxia,68.83694581280788,203,208
+pbmc,platelets,hallmark_hypoxia,60.948275862068975,203,208
+pbmc,t-cells,hallmark_hypoxia,67.5448275862069,203,208
+pbmc,b-cells,altitude_genes_114,97.311320754717,106,110
+pbmc,dendritic cells,altitude_genes_114,111.21698113207547,106,110
+pbmc,macrophages,altitude_genes_114,361.8528301886793,106,110
+pbmc,monocytes,altitude_genes_114,313.50471698113205,106,110
+pbmc,nk-cells,altitude_genes_114,93.55188679245282,106,110
+pbmc,platelets,altitude_genes_114,580.1537735849057,106,110
+pbmc,t-cells,altitude_genes_114,128.77075471698114,106,110
+pbmc,b-cells,ros_signature,20.85454545454546,11,11
+pbmc,dendritic cells,ros_signature,27.799999999999997,11,11
+pbmc,macrophages,ros_signature,103.96363636363635,11,11
+pbmc,monocytes,ros_signature,69.13636363636363,11,11
+pbmc,nk-cells,ros_signature,28.66363636363636,11,11
+pbmc,platelets,ros_signature,102.01818181818182,11,11
+pbmc,t-cells,ros_signature,20.03090909090909,11,11
+pbmc,b-cells,altitude_signature,62.42222222222222,9,9
+pbmc,dendritic cells,altitude_signature,49.166666666666664,9,9
+pbmc,macrophages,altitude_signature,130.64444444444445,9,9
+pbmc,monocytes,altitude_signature,122.25555555555556,9,9
+pbmc,nk-cells,altitude_signature,61.888888888888886,9,9
+pbmc,platelets,altitude_signature,64.45555555555555,9,9
+pbmc,t-cells,altitude_signature,60.99555555555555,9,9
+pbmc,b-cells,hif_targets,52.958,50,50
+pbmc,dendritic cells,hif_targets,37.342,50,50
+pbmc,macrophages,hif_targets,122.088,50,50
+pbmc,monocytes,hif_targets,106.52200000000002,50,50
+pbmc,nk-cells,hif_targets,59.806,50,50
+pbmc,platelets,hif_targets,161.676,50,50
+pbmc,t-cells,hif_targets,63.7052,50,50
+pbmc,b-cells,combined_hcc_signature,41.23684210526316,19,19
+pbmc,dendritic cells,combined_hcc_signature,39.38421052631579,19,19
+pbmc,macrophages,combined_hcc_signature,118.03157894736844,19,19
+pbmc,monocytes,combined_hcc_signature,91.9263157894737,19,19
+pbmc,nk-cells,combined_hcc_signature,45.494736842105254,19,19
+pbmc,platelets,combined_hcc_signature,89.59473684210526,19,19
+pbmc,t-cells,combined_hcc_signature,40.38631578947368,19,19
+placenta,cytotrophoblasts,hallmark_hypoxia,132.73159746657282,203,208
+placenta,endothelial cells,hallmark_hypoxia,113.5832512315271,203,208
+placenta,extravillous trophoblasts,hallmark_hypoxia,279.96288998357966,203,208
+placenta,fibroblasts,hallmark_hypoxia,143.07454844006568,203,208
+placenta,hofbauer cells,hallmark_hypoxia,186.79146141215105,203,208
+placenta,mixed immune cells,hallmark_hypoxia,119.2283251231527,203,208
+placenta,smooth muscle cells,hallmark_hypoxia,158.44934318555008,203,208
+placenta,syncytiotrophoblasts,hallmark_hypoxia,205.9881773399015,203,208
+placenta,t-cells,hallmark_hypoxia,100.69605911330048,203,208
+placenta,cytotrophoblasts,altitude_genes_114,252.36859838274933,106,110
+placenta,endothelial cells,altitude_genes_114,158.66603773584907,106,110
+placenta,extravillous trophoblasts,altitude_genes_114,466.87515723270445,106,110
+placenta,fibroblasts,altitude_genes_114,178.7386792452831,106,110
+placenta,hofbauer cells,altitude_genes_114,1166.1062893081764,106,110
+placenta,mixed immune cells,altitude_genes_114,1803.9495283018864,106,110
+placenta,smooth muscle cells,altitude_genes_114,180.2748427672956,106,110
+placenta,syncytiotrophoblasts,altitude_genes_114,345.12924528301886,106,110
+placenta,t-cells,altitude_genes_114,166.65283018867922,106,110
+placenta,cytotrophoblasts,ros_signature,42.63246753246753,11,11
+placenta,endothelial cells,ros_signature,19.918181818181814,11,11
+placenta,extravillous trophoblasts,ros_signature,54.963636363636354,11,11
+placenta,fibroblasts,ros_signature,18.3,11,11
+placenta,hofbauer cells,ros_signature,120.6939393939394,11,11
+placenta,mixed immune cells,ros_signature,28.14090909090909,11,11
+placenta,smooth muscle cells,ros_signature,26.672727272727272,11,11
+placenta,syncytiotrophoblasts,ros_signature,306.82727272727277,11,11
+placenta,t-cells,ros_signature,26.563636363636363,11,11
+placenta,cytotrophoblasts,altitude_signature,150.31587301587302,9,9
+placenta,endothelial cells,altitude_signature,101.11111111111111,9,9
+placenta,extravillous trophoblasts,altitude_signature,395.4555555555555,9,9
+placenta,fibroblasts,altitude_signature,102.44444444444444,9,9
+placenta,hofbauer cells,altitude_signature,229.5259259259259,9,9
+placenta,mixed immune cells,altitude_signature,108.56666666666666,9,9
+placenta,smooth muscle cells,altitude_signature,133.8351851851852,9,9
+placenta,syncytiotrophoblasts,altitude_signature,210.13333333333333,9,9
+placenta,t-cells,altitude_signature,117.7,9,9
+placenta,cytotrophoblasts,hif_targets,256.7205714285714,50,50
+placenta,endothelial cells,hif_targets,147.874,50,50
+placenta,extravillous trophoblasts,hif_targets,670.7113333333334,50,50
+placenta,fibroblasts,hif_targets,227.06133333333335,50,50
+placenta,hofbauer cells,hif_targets,247.55666666666667,50,50
+placenta,mixed immune cells,hif_targets,198.68,50,50
+placenta,smooth muscle cells,hif_targets,191.41600000000005,50,50
+placenta,syncytiotrophoblasts,hif_targets,413.574,50,50
+placenta,t-cells,hif_targets,159.108,50,50
+placenta,cytotrophoblasts,combined_hcc_signature,92.36390977443612,19,19
+placenta,endothelial cells,combined_hcc_signature,58.67894736842104,19,19
+placenta,extravillous trophoblasts,combined_hcc_signature,202.96666666666664,19,19
+placenta,fibroblasts,combined_hcc_signature,58.67719298245615,19,19
+placenta,hofbauer cells,combined_hcc_signature,153.4473684210526,19,19
+placenta,mixed immune cells,combined_hcc_signature,67.44210526315791,19,19
+placenta,smooth muscle cells,combined_hcc_signature,78.07719298245615,19,19
+placenta,syncytiotrophoblasts,combined_hcc_signature,243.35789473684216,19,19
+placenta,t-cells,combined_hcc_signature,70.74736842105263,19,19
+prostate,basal prostatic cells,hallmark_hypoxia,152.0615763546798,203,208
+prostate,club cells,hallmark_hypoxia,112.635960591133,203,208
+prostate,endothelial cells,hallmark_hypoxia,134.8177339901478,203,208
+prostate,fibroblasts,hallmark_hypoxia,133.4113300492611,203,208
+prostate,macrophages,hallmark_hypoxia,136.46157635467983,203,208
+prostate,mixed cell types,hallmark_hypoxia,119.09655172413794,203,208
+prostate,prostatic glandular cells,hallmark_hypoxia,56.61305418719211,203,208
+prostate,smooth muscle cells,hallmark_hypoxia,144.58522167487683,203,208
+prostate,t-cells,hallmark_hypoxia,137.05344827586205,203,208
+prostate,basal prostatic cells,altitude_genes_114,172.17075471698112,106,110
+prostate,club cells,altitude_genes_114,141.48207547169812,106,110
+prostate,endothelial cells,altitude_genes_114,701.4198113207545,106,110
+prostate,fibroblasts,altitude_genes_114,141.14811320754717,106,110
+prostate,macrophages,altitude_genes_114,344.2528301886792,106,110
+prostate,mixed cell types,altitude_genes_114,257.5990566037736,106,110
+prostate,prostatic glandular cells,altitude_genes_114,143.9547169811321,106,110
+prostate,smooth muscle cells,altitude_genes_114,135.05377358490566,106,110
+prostate,t-cells,altitude_genes_114,152.70424528301888,106,110
+prostate,basal prostatic cells,ros_signature,59.03636363636363,11,11
+prostate,club cells,ros_signature,71.89999999999999,11,11
+prostate,endothelial cells,ros_signature,40.38181818181818,11,11
+prostate,fibroblasts,ros_signature,56.400000000000006,11,11
+prostate,macrophages,ros_signature,79.2,11,11
+prostate,mixed cell types,ros_signature,64.14242424242424,11,11
+prostate,prostatic glandular cells,ros_signature,47.35,11,11
+prostate,smooth muscle cells,ros_signature,38.76363636363636,11,11
+prostate,t-cells,ros_signature,39.56818181818182,11,11
+prostate,basal prostatic cells,altitude_signature,64.44444444444444,9,9
+prostate,club cells,altitude_signature,55.888888888888886,9,9
+prostate,endothelial cells,altitude_signature,61.81111111111112,9,9
+prostate,fibroblasts,altitude_signature,47.011111111111106,9,9
+prostate,macrophages,altitude_signature,111.14444444444445,9,9
+prostate,mixed cell types,altitude_signature,74.16666666666669,9,9
+prostate,prostatic glandular cells,altitude_signature,48.361111111111114,9,9
+prostate,smooth muscle cells,altitude_signature,65.95555555555555,9,9
+prostate,t-cells,altitude_signature,66.0,9,9
+prostate,basal prostatic cells,hif_targets,109.66,50,50
+prostate,club cells,hif_targets,109.91,50,50
+prostate,endothelial cells,hif_targets,110.148,50,50
+prostate,fibroblasts,hif_targets,72.66199999999999,50,50
+prostate,macrophages,hif_targets,134.034,50,50
+prostate,mixed cell types,hif_targets,182.6926666666667,50,50
+prostate,prostatic glandular cells,hif_targets,67.907,50,50
+prostate,smooth muscle cells,hif_targets,82.04,50,50
+prostate,t-cells,hif_targets,136.515,50,50
+prostate,basal prostatic cells,combined_hcc_signature,64.53421052631579,19,19
+prostate,club cells,combined_hcc_signature,67.83157894736841,19,19
+prostate,endothelial cells,combined_hcc_signature,52.52894736842105,19,19
+prostate,fibroblasts,combined_hcc_signature,54.61052631578948,19,19
+prostate,macrophages,combined_hcc_signature,88.37368421052633,19,19
+prostate,mixed cell types,combined_hcc_signature,72.0824561403509,19,19
+prostate,prostatic glandular cells,combined_hcc_signature,50.15526315789473,19,19
+prostate,smooth muscle cells,combined_hcc_signature,53.42631578947369,19,19
+prostate,t-cells,combined_hcc_signature,54.026315789473685,19,19
+rectum,distal enterocytes,hallmark_hypoxia,154.4536945812808,203,208
+rectum,enteroendocrine cells,hallmark_hypoxia,92.41576354679805,203,208
+rectum,intestinal goblet cells,hallmark_hypoxia,128.72721674876848,203,208
+rectum,mixed immune cells,hallmark_hypoxia,94.45862068965516,203,208
+rectum,paneth cells,hallmark_hypoxia,133.96502463054188,203,208
+rectum,undifferentiated cells,hallmark_hypoxia,111.5231527093596,203,208
+rectum,distal enterocytes,altitude_genes_114,263.5811320754717,106,110
+rectum,enteroendocrine cells,altitude_genes_114,121.60094339622644,106,110
+rectum,intestinal goblet cells,altitude_genes_114,163.99127358490566,106,110
+rectum,mixed immune cells,altitude_genes_114,167.7396226415094,106,110
+rectum,paneth cells,altitude_genes_114,232.2028301886792,106,110
+rectum,undifferentiated cells,altitude_genes_114,192.40990566037735,106,110
+rectum,distal enterocytes,ros_signature,34.236363636363635,11,11
+rectum,enteroendocrine cells,ros_signature,31.40909090909091,11,11
+rectum,intestinal goblet cells,ros_signature,30.518181818181823,11,11
+rectum,mixed immune cells,ros_signature,19.98181818181818,11,11
+rectum,paneth cells,ros_signature,31.70909090909091,11,11
+rectum,undifferentiated cells,ros_signature,24.35454545454546,11,11
+rectum,distal enterocytes,altitude_signature,113.22222222222224,9,9
+rectum,enteroendocrine cells,altitude_signature,46.22222222222223,9,9
+rectum,intestinal goblet cells,altitude_signature,62.90833333333333,9,9
+rectum,mixed immune cells,altitude_signature,144.10000000000002,9,9
+rectum,paneth cells,altitude_signature,92.28888888888888,9,9
+rectum,undifferentiated cells,altitude_signature,49.82222222222222,9,9
+rectum,distal enterocytes,hif_targets,151.24399999999997,50,50
+rectum,enteroendocrine cells,hif_targets,83.86200000000001,50,50
+rectum,intestinal goblet cells,hif_targets,105.182,50,50
+rectum,mixed immune cells,hif_targets,187.114,50,50
+rectum,paneth cells,hif_targets,123.758,50,50
+rectum,undifferentiated cells,hif_targets,122.282,50,50
+rectum,distal enterocytes,combined_hcc_signature,72.23157894736842,19,19
+rectum,enteroendocrine cells,combined_hcc_signature,40.07894736842106,19,19
+rectum,intestinal goblet cells,combined_hcc_signature,47.23815789473684,19,19
+rectum,mixed immune cells,combined_hcc_signature,78.96842105263157,19,19
+rectum,paneth cells,combined_hcc_signature,61.51052631578948,19,19
+rectum,undifferentiated cells,combined_hcc_signature,37.660526315789475,19,19
+salivary gland,b-cells,hallmark_hypoxia,93.0310344827586,203,208
+salivary gland,endothelial cells,hallmark_hypoxia,112.9103448275862,203,208
+salivary gland,fibroblasts,hallmark_hypoxia,139.29129720853857,203,208
+salivary gland,macrophages,hallmark_hypoxia,127.82241379310344,203,208
+salivary gland,mixed immune cells,hallmark_hypoxia,79.3911330049261,203,208
+salivary gland,mucus glandular cells,hallmark_hypoxia,87.69704433497537,203,208
+salivary gland,plasma cells,hallmark_hypoxia,114.87783251231528,203,208
+salivary gland,salivary duct cells,hallmark_hypoxia,106.88029556650248,203,208
+salivary gland,serous glandular cells,hallmark_hypoxia,115.78156228008444,203,208
+salivary gland,smooth muscle cells,hallmark_hypoxia,119.22290640394088,203,208
+salivary gland,t-cells,hallmark_hypoxia,98.0231527093596,203,208
+salivary gland,b-cells,altitude_genes_114,98.25141509433962,106,110
+salivary gland,endothelial cells,altitude_genes_114,108.38962264150943,106,110
+salivary gland,fibroblasts,altitude_genes_114,173.2704402515723,106,110
+salivary gland,macrophages,altitude_genes_114,228.93160377358495,106,110
+salivary gland,mixed immune cells,altitude_genes_114,94.51981132075473,106,110
+salivary gland,mucus glandular cells,altitude_genes_114,125.84528301886796,106,110
+salivary gland,plasma cells,altitude_genes_114,114.6132075471698,106,110
+salivary gland,salivary duct cells,altitude_genes_114,125.1858490566038,106,110
+salivary gland,serous glandular cells,altitude_genes_114,139.09824797843663,106,110
+salivary gland,smooth muscle cells,altitude_genes_114,110.13160377358491,106,110
+salivary gland,t-cells,altitude_genes_114,87.44952830188679,106,110
+salivary gland,b-cells,ros_signature,31.15,11,11
+salivary gland,endothelial cells,ros_signature,45.64545454545455,11,11
+salivary gland,fibroblasts,ros_signature,67.35757575757576,11,11
+salivary gland,macrophages,ros_signature,68.84545454545454,11,11
+salivary gland,mixed immune cells,ros_signature,30.863636363636363,11,11
+salivary gland,mucus glandular cells,ros_signature,69.55454545454546,11,11
+salivary gland,plasma cells,ros_signature,65.43636363636364,11,11
+salivary gland,salivary duct cells,ros_signature,65.7,11,11
+salivary gland,serous glandular cells,ros_signature,48.12207792207792,11,11
+salivary gland,smooth muscle cells,ros_signature,36.52272727272727,11,11
+salivary gland,t-cells,ros_signature,28.390909090909087,11,11
+salivary gland,b-cells,altitude_signature,76.08888888888889,9,9
+salivary gland,endothelial cells,altitude_signature,69.63333333333334,9,9
+salivary gland,fibroblasts,altitude_signature,72.22962962962963,9,9
+salivary gland,macrophages,altitude_signature,90.22222222222224,9,9
+salivary gland,mixed immune cells,altitude_signature,70.71111111111111,9,9
+salivary gland,mucus glandular cells,altitude_signature,67.57777777777778,9,9
+salivary gland,plasma cells,altitude_signature,73.43333333333334,9,9
+salivary gland,salivary duct cells,altitude_signature,66.88888888888889,9,9
+salivary gland,serous glandular cells,altitude_signature,75.14285714285714,9,9
+salivary gland,smooth muscle cells,altitude_signature,69.30555555555556,9,9
+salivary gland,t-cells,altitude_signature,66.61111111111111,9,9
+salivary gland,b-cells,hif_targets,89.08999999999997,50,50
+salivary gland,endothelial cells,hif_targets,104.91,50,50
+salivary gland,fibroblasts,hif_targets,77.38933333333331,50,50
+salivary gland,macrophages,hif_targets,84.811,50,50
+salivary gland,mixed immune cells,hif_targets,85.288,50,50
+salivary gland,mucus glandular cells,hif_targets,78.06099999999999,50,50
+salivary gland,plasma cells,hif_targets,87.998,50,50
+salivary gland,salivary duct cells,hif_targets,92.574,50,50
+salivary gland,serous glandular cells,hif_targets,89.63199999999999,50,50
+salivary gland,smooth muscle cells,hif_targets,77.465,50,50
+salivary gland,t-cells,hif_targets,85.38100000000003,50,50
+salivary gland,b-cells,combined_hcc_signature,53.74736842105264,19,19
+salivary gland,endothelial cells,combined_hcc_signature,59.11052631578948,19,19
+salivary gland,fibroblasts,combined_hcc_signature,72.53333333333333,19,19
+salivary gland,macrophages,combined_hcc_signature,77.1578947368421,19,19
+salivary gland,mixed immune cells,combined_hcc_signature,51.036842105263155,19,19
+salivary gland,mucus glandular cells,combined_hcc_signature,71.67368421052633,19,19
+salivary gland,plasma cells,combined_hcc_signature,72.33684210526314,19,19
+salivary gland,salivary duct cells,combined_hcc_signature,69.51052631578949,19,19
+salivary gland,serous glandular cells,combined_hcc_signature,63.25563909774435,19,19
+salivary gland,smooth muscle cells,combined_hcc_signature,53.897368421052626,19,19
+salivary gland,t-cells,combined_hcc_signature,47.73157894736841,19,19
+skeletal muscle,endothelial cells,hallmark_hypoxia,191.52364532019703,203,208
+skeletal muscle,fibroblasts,hallmark_hypoxia,166.3572523262178,203,208
+skeletal muscle,macrophages,hallmark_hypoxia,161.6197044334975,203,208
+skeletal muscle,mixed cell types,hallmark_hypoxia,139.7615763546798,203,208
+skeletal muscle,skeletal myocytes,hallmark_hypoxia,159.9369458128079,203,208
+skeletal muscle,smooth muscle cells,hallmark_hypoxia,208.1401477832512,203,208
+skeletal muscle,t-cells,hallmark_hypoxia,118.39852216748768,203,208
+skeletal muscle,endothelial cells,altitude_genes_114,137.26886792452828,106,110
+skeletal muscle,fibroblasts,altitude_genes_114,202.01551362683432,106,110
+skeletal muscle,macrophages,altitude_genes_114,401.2707547169812,106,110
+skeletal muscle,mixed cell types,altitude_genes_114,103.05,106,110
+skeletal muscle,skeletal myocytes,altitude_genes_114,188.20471698113204,106,110
+skeletal muscle,smooth muscle cells,altitude_genes_114,135.41415094339624,106,110
+skeletal muscle,t-cells,altitude_genes_114,122.2075471698113,106,110
+skeletal muscle,endothelial cells,ros_signature,46.51212121212121,11,11
+skeletal muscle,fibroblasts,ros_signature,52.31818181818182,11,11
+skeletal muscle,macrophages,ros_signature,121.48636363636363,11,11
+skeletal muscle,mixed cell types,ros_signature,52.24545454545455,11,11
+skeletal muscle,skeletal myocytes,ros_signature,52.6,11,11
+skeletal muscle,smooth muscle cells,ros_signature,41.73636363636364,11,11
+skeletal muscle,t-cells,ros_signature,33.13636363636363,11,11
+skeletal muscle,endothelial cells,altitude_signature,94.78518518518518,9,9
+skeletal muscle,fibroblasts,altitude_signature,98.63827160493828,9,9
+skeletal muscle,macrophages,altitude_signature,151.0,9,9
+skeletal muscle,mixed cell types,altitude_signature,65.81666666666666,9,9
+skeletal muscle,skeletal myocytes,altitude_signature,74.36666666666666,9,9
+skeletal muscle,smooth muscle cells,altitude_signature,91.93333333333334,9,9
+skeletal muscle,t-cells,altitude_signature,113.0,9,9
+skeletal muscle,endothelial cells,hif_targets,114.98466666666668,50,50
+skeletal muscle,fibroblasts,hif_targets,86.73888888888888,50,50
+skeletal muscle,macrophages,hif_targets,143.464,50,50
+skeletal muscle,mixed cell types,hif_targets,88.44999999999999,50,50
+skeletal muscle,skeletal myocytes,hif_targets,179.69,50,50
+skeletal muscle,smooth muscle cells,hif_targets,108.462,50,50
+skeletal muscle,t-cells,hif_targets,123.31,50,50
+skeletal muscle,endothelial cells,combined_hcc_signature,70.99473684210525,19,19
+skeletal muscle,fibroblasts,combined_hcc_signature,74.70526315789473,19,19
+skeletal muscle,macrophages,combined_hcc_signature,127.29473684210524,19,19
+skeletal muscle,mixed cell types,combined_hcc_signature,59.04210526315789,19,19
+skeletal muscle,skeletal myocytes,combined_hcc_signature,64.80526315789473,19,19
+skeletal muscle,smooth muscle cells,combined_hcc_signature,67.51578947368424,19,19
+skeletal muscle,t-cells,combined_hcc_signature,72.66842105263159,19,19
+skin,b-cells,hallmark_hypoxia,172.81330049261084,203,208
+skin,basal keratinocytes,hallmark_hypoxia,181.52857142857144,203,208
+skin,endothelial cells,hallmark_hypoxia,177.08998357963873,203,208
+skin,fibroblasts,hallmark_hypoxia,166.048645320197,203,208
+skin,granulocytes,hallmark_hypoxia,147.36059113300493,203,208
+skin,langerhans cells,hallmark_hypoxia,208.1733990147783,203,208
+skin,macrophages,hallmark_hypoxia,200.4817733990148,203,208
+skin,melanocytes,hallmark_hypoxia,111.45960591133006,203,208
+skin,smooth muscle cells,hallmark_hypoxia,182.09622331691295,203,208
+skin,suprabasal keratinocytes,hallmark_hypoxia,170.71477832512318,203,208
+skin,t-cells,hallmark_hypoxia,168.41231527093598,203,208
+skin,b-cells,altitude_genes_114,378.20566037735847,106,110
+skin,basal keratinocytes,altitude_genes_114,178.91415094339624,106,110
+skin,endothelial cells,altitude_genes_114,212.6034591194968,106,110
+skin,fibroblasts,altitude_genes_114,243.9441037735849,106,110
+skin,granulocytes,altitude_genes_114,1944.711320754717,106,110
+skin,langerhans cells,altitude_genes_114,649.6504716981132,106,110
+skin,macrophages,altitude_genes_114,916.4679245283018,106,110
+skin,melanocytes,altitude_genes_114,220.11415094339625,106,110
+skin,smooth muscle cells,altitude_genes_114,182.775786163522,106,110
+skin,suprabasal keratinocytes,altitude_genes_114,152.1877358490566,106,110
+skin,t-cells,altitude_genes_114,256.5377358490566,106,110
+skin,b-cells,ros_signature,98.54545454545456,11,11
+skin,basal keratinocytes,ros_signature,54.10909090909092,11,11
+skin,endothelial cells,ros_signature,57.63030303030303,11,11
+skin,fibroblasts,ros_signature,60.18181818181818,11,11
+skin,granulocytes,ros_signature,77.93636363636364,11,11
+skin,langerhans cells,ros_signature,103.97727272727272,11,11
+skin,macrophages,ros_signature,366.9,11,11
+skin,melanocytes,ros_signature,36.38181818181818,11,11
+skin,smooth muscle cells,ros_signature,39.00303030303031,11,11
+skin,suprabasal keratinocytes,ros_signature,49.03636363636363,11,11
+skin,t-cells,ros_signature,37.190909090909095,11,11
+skin,b-cells,altitude_signature,165.25555555555556,9,9
+skin,basal keratinocytes,altitude_signature,326.47777777777776,9,9
+skin,endothelial cells,altitude_signature,155.90740740740742,9,9
+skin,fibroblasts,altitude_signature,147.41111111111113,9,9
+skin,granulocytes,altitude_signature,154.66666666666666,9,9
+skin,langerhans cells,altitude_signature,231.0833333333333,9,9
+skin,macrophages,altitude_signature,463.1666666666667,9,9
+skin,melanocytes,altitude_signature,179.4111111111111,9,9
+skin,smooth muscle cells,altitude_signature,167.4925925925926,9,9
+skin,suprabasal keratinocytes,altitude_signature,271.1,9,9
+skin,t-cells,altitude_signature,182.68888888888887,9,9
+skin,b-cells,hif_targets,173.02,50,50
+skin,basal keratinocytes,hif_targets,211.532,50,50
+skin,endothelial cells,hif_targets,162.43600000000004,50,50
+skin,fibroblasts,hif_targets,118.1955,50,50
+skin,granulocytes,hif_targets,130.044,50,50
+skin,langerhans cells,hif_targets,173.19,50,50
+skin,macrophages,hif_targets,189.356,50,50
+skin,melanocytes,hif_targets,190.616,50,50
+skin,smooth muscle cells,hif_targets,146.8766666666667,50,50
+skin,suprabasal keratinocytes,hif_targets,176.48800000000003,50,50
+skin,t-cells,hif_targets,201.708,50,50
+skin,b-cells,combined_hcc_signature,129.26842105263157,19,19
+skin,basal keratinocytes,combined_hcc_signature,185.7,19,19
+skin,endothelial cells,combined_hcc_signature,105.04561403508772,19,19
+skin,fibroblasts,combined_hcc_signature,102.63947368421054,19,19
+skin,granulocytes,combined_hcc_signature,118.13157894736844,19,19
+skin,langerhans cells,combined_hcc_signature,162.6236842105263,19,19
+skin,macrophages,combined_hcc_signature,280.9736842105263,19,19
+skin,melanocytes,combined_hcc_signature,104.3315789473684,19,19
+skin,smooth muscle cells,combined_hcc_signature,101.40350877192982,19,19
+skin,suprabasal keratinocytes,combined_hcc_signature,156.5157894736842,19,19
+skin,t-cells,combined_hcc_signature,107.6263157894737,19,19
+small intestine,enteroendocrine cells,hallmark_hypoxia,108.91379310344828,203,208
+small intestine,intestinal goblet cells,hallmark_hypoxia,122.54482758620688,203,208
+small intestine,mixed immune cells,hallmark_hypoxia,71.86059113300493,203,208
+small intestine,paneth cells,hallmark_hypoxia,208.8334975369458,203,208
+small intestine,proximal enterocytes,hallmark_hypoxia,237.66600985221675,203,208
+small intestine,undifferentiated cells,hallmark_hypoxia,128.9646962233169,203,208
+small intestine,enteroendocrine cells,altitude_genes_114,182.82830188679245,106,110
+small intestine,intestinal goblet cells,altitude_genes_114,145.63301886792456,106,110
+small intestine,mixed immune cells,altitude_genes_114,114.69811320754717,106,110
+small intestine,paneth cells,altitude_genes_114,302.83490566037733,106,110
+small intestine,proximal enterocytes,altitude_genes_114,906.760566037736,106,110
+small intestine,undifferentiated cells,altitude_genes_114,212.4317610062893,106,110
+small intestine,enteroendocrine cells,ros_signature,42.75454545454546,11,11
+small intestine,intestinal goblet cells,ros_signature,34.04545454545455,11,11
+small intestine,mixed immune cells,ros_signature,12.090909090909092,11,11
+small intestine,paneth cells,ros_signature,41.14545454545455,11,11
+small intestine,proximal enterocytes,ros_signature,69.2218181818182,11,11
+small intestine,undifferentiated cells,ros_signature,28.08787878787879,11,11
+small intestine,enteroendocrine cells,altitude_signature,51.488888888888894,9,9
+small intestine,intestinal goblet cells,altitude_signature,62.05,9,9
+small intestine,mixed immune cells,altitude_signature,56.400000000000006,9,9
+small intestine,paneth cells,altitude_signature,109.0111111111111,9,9
+small intestine,proximal enterocytes,altitude_signature,235.99333333333337,9,9
+small intestine,undifferentiated cells,altitude_signature,65.92592592592592,9,9
+small intestine,enteroendocrine cells,hif_targets,115.006,50,50
+small intestine,intestinal goblet cells,hif_targets,97.999,50,50
+small intestine,mixed immune cells,hif_targets,76.62800000000001,50,50
+small intestine,paneth cells,hif_targets,130.282,50,50
+small intestine,proximal enterocytes,hif_targets,274.43160000000006,50,50
+small intestine,undifferentiated cells,hif_targets,144.136,50,50
+small intestine,enteroendocrine cells,combined_hcc_signature,48.6,19,19
+small intestine,intestinal goblet cells,combined_hcc_signature,48.89473684210526,19,19
+small intestine,mixed immune cells,combined_hcc_signature,33.078947368421055,19,19
+small intestine,paneth cells,combined_hcc_signature,75.27368421052631,19,19
+small intestine,proximal enterocytes,combined_hcc_signature,148.45157894736843,19,19
+small intestine,undifferentiated cells,combined_hcc_signature,47.31403508771931,19,19
+spleen,b-cells,hallmark_hypoxia,77.06896551724137,203,208
+spleen,macrophages,hallmark_hypoxia,150.46453201970442,203,208
+spleen,plasma cells,hallmark_hypoxia,100.4536945812808,203,208
+spleen,t-cells,hallmark_hypoxia,100.79763546798029,203,208
+spleen,b-cells,altitude_genes_114,148.77783018867925,106,110
+spleen,macrophages,altitude_genes_114,579.3792452830188,106,110
+spleen,plasma cells,altitude_genes_114,203.60283018867923,106,110
+spleen,t-cells,altitude_genes_114,127.321320754717,106,110
+spleen,b-cells,ros_signature,42.78636363636363,11,11
+spleen,macrophages,ros_signature,144.45454545454547,11,11
+spleen,plasma cells,ros_signature,51.24545454545455,11,11
+spleen,t-cells,ros_signature,37.378181818181815,11,11
+spleen,b-cells,altitude_signature,79.11666666666666,9,9
+spleen,macrophages,altitude_signature,190.57777777777775,9,9
+spleen,plasma cells,altitude_signature,120.14444444444445,9,9
+spleen,t-cells,altitude_signature,78.92222222222223,9,9
+spleen,b-cells,hif_targets,127.696,50,50
+spleen,macrophages,hif_targets,162.384,50,50
+spleen,plasma cells,hif_targets,235.85,50,50
+spleen,t-cells,hif_targets,133.276,50,50
+spleen,b-cells,combined_hcc_signature,61.46315789473685,19,19
+spleen,macrophages,combined_hcc_signature,141.18947368421053,19,19
+spleen,plasma cells,combined_hcc_signature,86.32631578947367,19,19
+spleen,t-cells,combined_hcc_signature,58.918947368421065,19,19
+stomach,b-cells,hallmark_hypoxia,133.3315270935961,203,208
+stomach,fibroblasts,hallmark_hypoxia,221.54433497536945,203,208
+stomach,gastric mucus-secreting cells,hallmark_hypoxia,106.65024630541872,203,208
+stomach,macrophages,hallmark_hypoxia,200.8034482758621,203,208
+stomach,plasma cells,hallmark_hypoxia,168.25320197044337,203,208
+stomach,t-cells,hallmark_hypoxia,152.8512315270936,203,208
+stomach,b-cells,altitude_genes_114,136.34056603773584,106,110
+stomach,fibroblasts,altitude_genes_114,188.57264150943396,106,110
+stomach,gastric mucus-secreting cells,altitude_genes_114,115.9009433962264,106,110
+stomach,macrophages,altitude_genes_114,456.2877358490566,106,110
+stomach,plasma cells,altitude_genes_114,148.86509433962263,106,110
+stomach,t-cells,altitude_genes_114,144.5492924528302,106,110
+stomach,b-cells,ros_signature,48.61818181818182,11,11
+stomach,fibroblasts,ros_signature,111.22727272727272,11,11
+stomach,gastric mucus-secreting cells,ros_signature,130.28181818181818,11,11
+stomach,macrophages,ros_signature,93.06363636363636,11,11
+stomach,plasma cells,ros_signature,118.6,11,11
+stomach,t-cells,ros_signature,34.21818181818182,11,11
+stomach,b-cells,altitude_signature,73.86666666666666,9,9
+stomach,fibroblasts,altitude_signature,113.2,9,9
+stomach,gastric mucus-secreting cells,altitude_signature,45.72222222222222,9,9
+stomach,macrophages,altitude_signature,159.76666666666668,9,9
+stomach,plasma cells,altitude_signature,87.15555555555555,9,9
+stomach,t-cells,altitude_signature,88.84444444444445,9,9
+stomach,b-cells,hif_targets,126.838,50,50
+stomach,fibroblasts,hif_targets,123.46599999999998,50,50
+stomach,gastric mucus-secreting cells,hif_targets,94.008,50,50
+stomach,macrophages,hif_targets,193.32,50,50
+stomach,plasma cells,hif_targets,157.472,50,50
+stomach,t-cells,hif_targets,163.887,50,50
+stomach,b-cells,combined_hcc_signature,62.226315789473695,19,19
+stomach,fibroblasts,combined_hcc_signature,110.05263157894736,19,19
+stomach,gastric mucus-secreting cells,combined_hcc_signature,96.64736842105262,19,19
+stomach,macrophages,combined_hcc_signature,122.65263157894736,19,19
+stomach,plasma cells,combined_hcc_signature,109.70526315789472,19,19
+stomach,t-cells,combined_hcc_signature,61.296052631578945,19,19
+testis,early spermatids,hallmark_hypoxia,50.20623973727421,203,208
+testis,endothelial cells,hallmark_hypoxia,97.92413793103448,203,208
+testis,late spermatids,hallmark_hypoxia,74.54883884588318,203,208
+testis,leydig cells,hallmark_hypoxia,70.90985221674877,203,208
+testis,macrophages,hallmark_hypoxia,206.94482758620688,203,208
+testis,peritubular cells,hallmark_hypoxia,58.52413793103449,203,208
+testis,sertoli cells,hallmark_hypoxia,65.10049261083745,203,208
+testis,spermatocytes,hallmark_hypoxia,40.14729064039409,203,208
+testis,spermatogonia,hallmark_hypoxia,23.45935960591133,203,208
+testis,early spermatids,altitude_genes_114,102.60660377358488,106,110
+testis,endothelial cells,altitude_genes_114,126.31603773584904,106,110
+testis,late spermatids,altitude_genes_114,301.61671159029646,106,110
+testis,leydig cells,altitude_genes_114,154.411320754717,106,110
+testis,macrophages,altitude_genes_114,419.711320754717,106,110
+testis,peritubular cells,altitude_genes_114,123.40471698113204,106,110
+testis,sertoli cells,altitude_genes_114,94.39245283018866,106,110
+testis,spermatocytes,altitude_genes_114,73.58490566037734,106,110
+testis,spermatogonia,altitude_genes_114,53.92169811320755,106,110
+testis,early spermatids,ros_signature,74.62727272727271,11,11
+testis,endothelial cells,ros_signature,32.24545454545454,11,11
+testis,late spermatids,ros_signature,245.44805194805195,11,11
+testis,leydig cells,ros_signature,46.82727272727273,11,11
+testis,macrophages,ros_signature,61.2,11,11
+testis,peritubular cells,ros_signature,34.61818181818182,11,11
+testis,sertoli cells,ros_signature,40.06363636363636,11,11
+testis,spermatocytes,ros_signature,15.27575757575758,11,11
+testis,spermatogonia,ros_signature,19.99090909090909,11,11
+testis,early spermatids,altitude_signature,36.05185185185186,9,9
+testis,endothelial cells,altitude_signature,104.33333333333331,9,9
+testis,late spermatids,altitude_signature,26.82698412698413,9,9
+testis,leydig cells,altitude_signature,59.22222222222222,9,9
+testis,macrophages,altitude_signature,141.14444444444442,9,9
+testis,peritubular cells,altitude_signature,49.922222222222224,9,9
+testis,sertoli cells,altitude_signature,47.74444444444444,9,9
+testis,spermatocytes,altitude_signature,54.94074074074074,9,9
+testis,spermatogonia,altitude_signature,28.59444444444444,9,9
+testis,early spermatids,hif_targets,52.764,50,50
+testis,endothelial cells,hif_targets,91.814,50,50
+testis,late spermatids,hif_targets,145.10314285714284,50,50
+testis,leydig cells,hif_targets,76.074,50,50
+testis,macrophages,hif_targets,148.93599999999998,50,50
+testis,peritubular cells,hif_targets,73.48400000000001,50,50
+testis,sertoli cells,hif_targets,66.416,50,50
+testis,spermatocytes,hif_targets,30.216000000000005,50,50
+testis,spermatogonia,hif_targets,35.427,50,50
+testis,early spermatids,combined_hcc_signature,60.13684210526316,19,19
+testis,endothelial cells,combined_hcc_signature,66.06315789473685,19,19
+testis,late spermatids,combined_hcc_signature,154.64887218045112,19,19
+testis,leydig cells,combined_hcc_signature,53.49473684210527,19,19
+testis,macrophages,combined_hcc_signature,97.03684210526316,19,19
+testis,peritubular cells,combined_hcc_signature,43.39473684210526,19,19
+testis,sertoli cells,combined_hcc_signature,45.23684210526315,19,19
+testis,spermatocytes,combined_hcc_signature,34.81578947368421,19,19
+testis,spermatogonia,combined_hcc_signature,24.852631578947364,19,19
+thymus,b-cells,hallmark_hypoxia,111.98349753694582,203,208
+thymus,endothelial cells,hallmark_hypoxia,145.8696223316913,203,208
+thymus,fibroblasts,hallmark_hypoxia,164.9489326765189,203,208
+thymus,macrophages,hallmark_hypoxia,134.91576354679805,203,208
+thymus,mesothelial cells,hallmark_hypoxia,143.67487684729065,203,208
+thymus,plasma cells,hallmark_hypoxia,102.09080459770117,203,208
+thymus,smooth muscle cells,hallmark_hypoxia,174.78784893267652,203,208
+thymus,t-cells,hallmark_hypoxia,129.59889162561575,203,208
+thymus,b-cells,altitude_genes_114,121.01367924528304,106,110
+thymus,endothelial cells,altitude_genes_114,147.36981132075468,106,110
+thymus,fibroblasts,altitude_genes_114,250.212893081761,106,110
+thymus,macrophages,altitude_genes_114,679.3518867924528,106,110
+thymus,mesothelial cells,altitude_genes_114,179.0811320754717,106,110
+thymus,plasma cells,altitude_genes_114,190.1915094339623,106,110
+thymus,smooth muscle cells,altitude_genes_114,160.76761006289306,106,110
+thymus,t-cells,altitude_genes_114,129.22830188679242,106,110
+thymus,b-cells,ros_signature,43.75,11,11
+thymus,endothelial cells,ros_signature,53.56060606060607,11,11
+thymus,fibroblasts,ros_signature,78.5969696969697,11,11
+thymus,macrophages,ros_signature,224.8,11,11
+thymus,mesothelial cells,ros_signature,80.53636363636363,11,11
+thymus,plasma cells,ros_signature,42.57878787878788,11,11
+thymus,smooth muscle cells,ros_signature,42.96060606060607,11,11
+thymus,t-cells,ros_signature,36.09772727272728,11,11
+thymus,b-cells,altitude_signature,64.86111111111111,9,9
+thymus,endothelial cells,altitude_signature,86.46296296296296,9,9
+thymus,fibroblasts,altitude_signature,114.35555555555555,9,9
+thymus,macrophages,altitude_signature,263.9,9,9
+thymus,mesothelial cells,altitude_signature,116.66666666666669,9,9
+thymus,plasma cells,altitude_signature,123.58888888888887,9,9
+thymus,smooth muscle cells,altitude_signature,116.7,9,9
+thymus,t-cells,altitude_signature,75.14722222222223,9,9
+thymus,b-cells,hif_targets,113.688,50,50
+thymus,endothelial cells,hif_targets,143.88733333333334,50,50
+thymus,fibroblasts,hif_targets,131.32133333333334,50,50
+thymus,macrophages,hif_targets,143.738,50,50
+thymus,mesothelial cells,hif_targets,176.16,50,50
+thymus,plasma cells,hif_targets,205.16066666666669,50,50
+thymus,smooth muscle cells,hif_targets,132.81266666666664,50,50
+thymus,t-cells,hif_targets,147.3315,50,50
+thymus,b-cells,combined_hcc_signature,55.01315789473684,19,19
+thymus,endothelial cells,combined_hcc_signature,71.20526315789473,19,19
+thymus,fibroblasts,combined_hcc_signature,94.06315789473685,19,19
+thymus,macrophages,combined_hcc_signature,175.73684210526315,19,19
+thymus,mesothelial cells,combined_hcc_signature,99.33684210526314,19,19
+thymus,plasma cells,combined_hcc_signature,82.68070175438598,19,19
+thymus,smooth muscle cells,combined_hcc_signature,79.82280701754387,19,19
+thymus,t-cells,combined_hcc_signature,56.11710526315789,19,19
+tongue,basal keratinocytes,hallmark_hypoxia,140.29522167487684,203,208
+tongue,endothelial cells,hallmark_hypoxia,143.54975369458128,203,208
+tongue,granulocytes,hallmark_hypoxia,130.55073891625617,203,208
+tongue,macrophages,hallmark_hypoxia,143.55615763546797,203,208
+tongue,serous glandular cells,hallmark_hypoxia,95.61034482758622,203,208
+tongue,smooth muscle cells,hallmark_hypoxia,165.84778325123156,203,208
+tongue,suprabasal keratinocytes,hallmark_hypoxia,248.57142857142856,203,208
+tongue,t-cells,hallmark_hypoxia,136.42536945812807,203,208
+tongue,basal keratinocytes,altitude_genes_114,192.03924528301891,106,110
+tongue,endothelial cells,altitude_genes_114,198.6518867924528,106,110
+tongue,granulocytes,altitude_genes_114,295.39528301886793,106,110
+tongue,macrophages,altitude_genes_114,268.52169811320755,106,110
+tongue,serous glandular cells,altitude_genes_114,137.99433962264152,106,110
+tongue,smooth muscle cells,altitude_genes_114,165.45188679245285,106,110
+tongue,suprabasal keratinocytes,altitude_genes_114,318.26352201257856,106,110
+tongue,t-cells,altitude_genes_114,118.50188679245282,106,110
+tongue,basal keratinocytes,ros_signature,65.92272727272727,11,11
+tongue,endothelial cells,ros_signature,46.459090909090904,11,11
+tongue,granulocytes,ros_signature,79.38181818181819,11,11
+tongue,macrophages,ros_signature,71.97272727272728,11,11
+tongue,serous glandular cells,ros_signature,42.18181818181818,11,11
+tongue,smooth muscle cells,ros_signature,54.6,11,11
+tongue,suprabasal keratinocytes,ros_signature,69.7030303030303,11,11
+tongue,t-cells,ros_signature,41.54090909090908,11,11
+tongue,basal keratinocytes,altitude_signature,121.70777777777776,9,9
+tongue,endothelial cells,altitude_signature,102.45555555555556,9,9
+tongue,granulocytes,altitude_signature,70.06666666666666,9,9
+tongue,macrophages,altitude_signature,128.8222222222222,9,9
+tongue,serous glandular cells,altitude_signature,87.8888888888889,9,9
+tongue,smooth muscle cells,altitude_signature,77.0111111111111,9,9
+tongue,suprabasal keratinocytes,altitude_signature,185.0259259259259,9,9
+tongue,t-cells,altitude_signature,87.91666666666667,9,9
+tongue,basal keratinocytes,hif_targets,183.9752,50,50
+tongue,endothelial cells,hif_targets,168.75400000000002,50,50
+tongue,granulocytes,hif_targets,86.448,50,50
+tongue,macrophages,hif_targets,141.546,50,50
+tongue,serous glandular cells,hif_targets,121.79,50,50
+tongue,smooth muscle cells,hif_targets,90.658,50,50
+tongue,suprabasal keratinocytes,hif_targets,320.9566666666667,50,50
+tongue,t-cells,hif_targets,134.075,50,50
+tongue,basal keratinocytes,combined_hcc_signature,95.40263157894736,19,19
+tongue,endothelial cells,combined_hcc_signature,74.92105263157896,19,19
+tongue,granulocytes,combined_hcc_signature,79.14736842105265,19,19
+tongue,macrophages,combined_hcc_signature,98.51578947368422,19,19
+tongue,serous glandular cells,combined_hcc_signature,66.05263157894738,19,19
+tongue,smooth muscle cells,combined_hcc_signature,67.50526315789473,19,19
+tongue,suprabasal keratinocytes,combined_hcc_signature,127.69649122807016,19,19
+tongue,t-cells,combined_hcc_signature,65.54473684210525,19,19
+vascular,endothelial cells,hallmark_hypoxia,115.04975369458128,203,208
+vascular,fibroblasts,hallmark_hypoxia,130.8032840722496,203,208
+vascular,macrophages,hallmark_hypoxia,147.94655172413795,203,208
+vascular,schwann cells,hallmark_hypoxia,109.89655172413794,203,208
+vascular,smooth muscle cells,hallmark_hypoxia,119.5769293924466,203,208
+vascular,t-cells,hallmark_hypoxia,135.71625615763548,203,208
+vascular,endothelial cells,altitude_genes_114,146.51792452830188,106,110
+vascular,fibroblasts,altitude_genes_114,295.5685534591194,106,110
+vascular,macrophages,altitude_genes_114,909.8650943396224,106,110
+vascular,schwann cells,altitude_genes_114,130.83396226415093,106,110
+vascular,smooth muscle cells,altitude_genes_114,164.11226415094333,106,110
+vascular,t-cells,altitude_genes_114,111.36792452830188,106,110
+vascular,endothelial cells,ros_signature,37.38636363636363,11,11
+vascular,fibroblasts,ros_signature,78.0,11,11
+vascular,macrophages,ros_signature,165.4818181818182,11,11
+vascular,schwann cells,ros_signature,39.790909090909096,11,11
+vascular,smooth muscle cells,ros_signature,49.90909090909091,11,11
+vascular,t-cells,ros_signature,47.57272727272727,11,11
+vascular,endothelial cells,altitude_signature,75.52222222222223,9,9
+vascular,fibroblasts,altitude_signature,96.8,9,9
+vascular,macrophages,altitude_signature,201.55555555555551,9,9
+vascular,schwann cells,altitude_signature,51.477777777777774,9,9
+vascular,smooth muscle cells,altitude_signature,104.3,9,9
+vascular,t-cells,altitude_signature,67.75555555555556,9,9
+vascular,endothelial cells,hif_targets,99.4855,50,50
+vascular,fibroblasts,hif_targets,118.00633333333332,50,50
+vascular,macrophages,hif_targets,105.935,50,50
+vascular,schwann cells,hif_targets,61.28,50,50
+vascular,smooth muscle cells,hif_targets,103.412,50,50
+vascular,t-cells,hif_targets,97.618,50,50
+vascular,endothelial cells,combined_hcc_signature,56.69868421052632,19,19
+vascular,fibroblasts,combined_hcc_signature,89.00614035087719,19,19
+vascular,macrophages,combined_hcc_signature,144.4157894736842,19,19
+vascular,schwann cells,combined_hcc_signature,46.731578947368426,19,19
+vascular,smooth muscle cells,combined_hcc_signature,77.74473684210525,19,19
+vascular,t-cells,combined_hcc_signature,58.41052631578947,19,19

@@ -1,0 +1,185 @@
+source,gene_set,tissue,n_cell_types,n_observations,H_statistic,p_value,eta_squared,p_bonferroni,significant_005,significant_bonferroni
+HPA,hallmark_hypoxia,adipose tissue,10,10,9.0,0.43727418891386727,,1.0,False,False
+HPA,hallmark_hypoxia,bone marrow,5,5,4.0,0.40600584970983794,,1.0,False,False
+HPA,hallmark_hypoxia,brain,6,6,5.0,0.41588018699550783,,1.0,False,False
+HPA,hallmark_hypoxia,breast,8,8,7.0,0.42887985755305463,,1.0,False,False
+HPA,hallmark_hypoxia,bronchus,5,5,4.0,0.40600584970983794,,1.0,False,False
+HPA,hallmark_hypoxia,colon,6,6,5.0,0.41588018699550783,,1.0,False,False
+HPA,hallmark_hypoxia,endometrium,7,7,6.0,0.4231900811268435,,1.0,False,False
+HPA,hallmark_hypoxia,esophagus,10,10,9.0,0.43727418891386727,,1.0,False,False
+HPA,hallmark_hypoxia,eye,5,5,4.0,0.40600584970983794,,1.0,False,False
+HPA,hallmark_hypoxia,fallopian tube,11,11,10.0,0.44049328506521246,,1.0,False,False
+HPA,hallmark_hypoxia,heart muscle,4,4,3.0,0.3916251762710884,,1.0,False,False
+HPA,hallmark_hypoxia,kidney,6,6,5.0,0.41588018699550783,,1.0,False,False
+HPA,hallmark_hypoxia,liver,10,10,9.0,0.43727418891386727,,1.0,False,False
+HPA,hallmark_hypoxia,lung,11,11,10.0,0.44049328506521246,,1.0,False,False
+HPA,hallmark_hypoxia,lymph node,3,3,2.0,0.36787944117144245,,1.0,False,False
+HPA,hallmark_hypoxia,ovary,7,7,6.0,0.4231900811268435,,1.0,False,False
+HPA,hallmark_hypoxia,pancreas,8,8,7.0,0.42887985755305463,,1.0,False,False
+HPA,hallmark_hypoxia,pbmc,7,7,6.0,0.4231900811268435,,1.0,False,False
+HPA,hallmark_hypoxia,placenta,9,9,8.0,0.43347012036670896,,1.0,False,False
+HPA,hallmark_hypoxia,prostate,9,9,8.0,0.43347012036670896,,1.0,False,False
+HPA,hallmark_hypoxia,rectum,6,6,5.0,0.41588018699550783,,1.0,False,False
+HPA,hallmark_hypoxia,salivary gland,11,11,10.0,0.44049328506521246,,1.0,False,False
+HPA,hallmark_hypoxia,skeletal muscle,7,7,6.0,0.4231900811268435,,1.0,False,False
+HPA,hallmark_hypoxia,skin,11,11,10.0,0.44049328506521246,,1.0,False,False
+HPA,hallmark_hypoxia,small intestine,6,6,5.0,0.41588018699550783,,1.0,False,False
+HPA,hallmark_hypoxia,spleen,4,4,3.0,0.3916251762710884,,1.0,False,False
+HPA,hallmark_hypoxia,stomach,6,6,5.0,0.41588018699550783,,1.0,False,False
+HPA,hallmark_hypoxia,testis,9,9,8.0,0.43347012036670896,,1.0,False,False
+HPA,hallmark_hypoxia,thymus,8,8,7.0,0.42887985755305463,,1.0,False,False
+HPA,hallmark_hypoxia,tongue,8,8,7.0,0.42887985755305463,,1.0,False,False
+HPA,hallmark_hypoxia,vascular,6,6,5.0,0.41588018699550783,,1.0,False,False
+HPA,ros_signature,adipose tissue,10,10,9.0,0.43727418891386727,,1.0,False,False
+HPA,ros_signature,bone marrow,5,5,4.0,0.40600584970983794,,1.0,False,False
+HPA,ros_signature,brain,6,6,5.0,0.41588018699550783,,1.0,False,False
+HPA,ros_signature,breast,8,8,7.0,0.42887985755305463,,1.0,False,False
+HPA,ros_signature,bronchus,5,5,4.0,0.40600584970983794,,1.0,False,False
+HPA,ros_signature,colon,6,6,5.0,0.41588018699550783,,1.0,False,False
+HPA,ros_signature,endometrium,7,7,6.0,0.4231900811268435,,1.0,False,False
+HPA,ros_signature,esophagus,10,10,9.0,0.43727418891386727,,1.0,False,False
+HPA,ros_signature,eye,5,5,4.0,0.40600584970983794,,1.0,False,False
+HPA,ros_signature,fallopian tube,11,11,10.0,0.44049328506521246,,1.0,False,False
+HPA,ros_signature,heart muscle,4,4,3.0,0.3916251762710884,,1.0,False,False
+HPA,ros_signature,kidney,6,6,5.0,0.41588018699550783,,1.0,False,False
+HPA,ros_signature,liver,10,10,9.0,0.43727418891386727,,1.0,False,False
+HPA,ros_signature,lung,11,11,10.0,0.44049328506521246,,1.0,False,False
+HPA,ros_signature,lymph node,3,3,2.0,0.36787944117144245,,1.0,False,False
+HPA,ros_signature,ovary,7,7,6.0,0.4231900811268435,,1.0,False,False
+HPA,ros_signature,pancreas,8,8,7.0,0.42887985755305463,,1.0,False,False
+HPA,ros_signature,pbmc,7,7,6.0,0.4231900811268435,,1.0,False,False
+HPA,ros_signature,placenta,9,9,8.0,0.43347012036670896,,1.0,False,False
+HPA,ros_signature,prostate,9,9,8.0,0.43347012036670896,,1.0,False,False
+HPA,ros_signature,rectum,6,6,5.0,0.41588018699550783,,1.0,False,False
+HPA,ros_signature,salivary gland,11,11,10.0,0.44049328506521246,,1.0,False,False
+HPA,ros_signature,skeletal muscle,7,7,6.0,0.4231900811268435,,1.0,False,False
+HPA,ros_signature,skin,11,11,10.0,0.44049328506521246,,1.0,False,False
+HPA,ros_signature,small intestine,6,6,5.0,0.41588018699550783,,1.0,False,False
+HPA,ros_signature,spleen,4,4,3.0,0.3916251762710884,,1.0,False,False
+HPA,ros_signature,stomach,6,6,5.0,0.41588018699550783,,1.0,False,False
+HPA,ros_signature,testis,9,9,8.0,0.43347012036670896,,1.0,False,False
+HPA,ros_signature,thymus,8,8,7.0,0.42887985755305463,,1.0,False,False
+HPA,ros_signature,tongue,8,8,7.0,0.42887985755305463,,1.0,False,False
+HPA,ros_signature,vascular,6,6,5.0,0.41588018699550783,,1.0,False,False
+HPA,altitude_signature,adipose tissue,10,10,9.0,0.43727418891386727,,1.0,False,False
+HPA,altitude_signature,bone marrow,5,5,4.0,0.40600584970983794,,1.0,False,False
+HPA,altitude_signature,brain,6,6,5.0,0.41588018699550783,,1.0,False,False
+HPA,altitude_signature,breast,8,8,7.0,0.42887985755305463,,1.0,False,False
+HPA,altitude_signature,bronchus,5,5,4.0,0.40600584970983794,,1.0,False,False
+HPA,altitude_signature,colon,6,6,5.0,0.41588018699550783,,1.0,False,False
+HPA,altitude_signature,endometrium,7,7,6.0,0.4231900811268435,,1.0,False,False
+HPA,altitude_signature,esophagus,10,10,9.0,0.43727418891386727,,1.0,False,False
+HPA,altitude_signature,eye,5,5,4.0,0.40600584970983794,,1.0,False,False
+HPA,altitude_signature,fallopian tube,11,11,10.0,0.44049328506521246,,1.0,False,False
+HPA,altitude_signature,heart muscle,4,4,3.0,0.3916251762710884,,1.0,False,False
+HPA,altitude_signature,kidney,6,6,5.0,0.41588018699550783,,1.0,False,False
+HPA,altitude_signature,liver,10,10,9.0,0.43727418891386727,,1.0,False,False
+HPA,altitude_signature,lung,11,11,10.0,0.44049328506521246,,1.0,False,False
+HPA,altitude_signature,lymph node,3,3,2.0,0.36787944117144245,,1.0,False,False
+HPA,altitude_signature,ovary,7,7,6.0,0.4231900811268435,,1.0,False,False
+HPA,altitude_signature,pancreas,8,8,7.0,0.42887985755305463,,1.0,False,False
+HPA,altitude_signature,pbmc,7,7,6.0,0.4231900811268435,,1.0,False,False
+HPA,altitude_signature,placenta,9,9,8.0,0.43347012036670896,,1.0,False,False
+HPA,altitude_signature,prostate,9,9,8.0,0.43347012036670896,,1.0,False,False
+HPA,altitude_signature,rectum,6,6,5.0,0.41588018699550783,,1.0,False,False
+HPA,altitude_signature,salivary gland,11,11,10.0,0.44049328506521246,,1.0,False,False
+HPA,altitude_signature,skeletal muscle,7,7,6.0,0.4231900811268435,,1.0,False,False
+HPA,altitude_signature,skin,11,11,10.0,0.44049328506521246,,1.0,False,False
+HPA,altitude_signature,small intestine,6,6,5.0,0.41588018699550783,,1.0,False,False
+HPA,altitude_signature,spleen,4,4,3.0,0.3916251762710884,,1.0,False,False
+HPA,altitude_signature,stomach,6,6,5.0,0.41588018699550783,,1.0,False,False
+HPA,altitude_signature,testis,9,9,8.0,0.43347012036670896,,1.0,False,False
+HPA,altitude_signature,thymus,8,8,7.0,0.42887985755305463,,1.0,False,False
+HPA,altitude_signature,tongue,8,8,7.0,0.42887985755305463,,1.0,False,False
+HPA,altitude_signature,vascular,6,6,5.0,0.41588018699550783,,1.0,False,False
+HPA,hif_targets,adipose tissue,10,10,9.0,0.43727418891386727,,1.0,False,False
+HPA,hif_targets,bone marrow,5,5,4.0,0.40600584970983794,,1.0,False,False
+HPA,hif_targets,brain,6,6,5.0,0.41588018699550783,,1.0,False,False
+HPA,hif_targets,breast,8,8,7.0,0.42887985755305463,,1.0,False,False
+HPA,hif_targets,bronchus,5,5,4.0,0.40600584970983794,,1.0,False,False
+HPA,hif_targets,colon,6,6,5.0,0.41588018699550783,,1.0,False,False
+HPA,hif_targets,endometrium,7,7,6.0,0.4231900811268435,,1.0,False,False
+HPA,hif_targets,esophagus,10,10,9.0,0.43727418891386727,,1.0,False,False
+HPA,hif_targets,eye,5,5,4.0,0.40600584970983794,,1.0,False,False
+HPA,hif_targets,fallopian tube,11,11,10.0,0.44049328506521246,,1.0,False,False
+HPA,hif_targets,heart muscle,4,4,3.0,0.3916251762710884,,1.0,False,False
+HPA,hif_targets,kidney,6,6,5.0,0.41588018699550783,,1.0,False,False
+HPA,hif_targets,liver,10,10,9.0,0.43727418891386727,,1.0,False,False
+HPA,hif_targets,lung,11,11,10.0,0.44049328506521246,,1.0,False,False
+HPA,hif_targets,lymph node,3,3,2.0,0.36787944117144245,,1.0,False,False
+HPA,hif_targets,ovary,7,7,6.0,0.4231900811268435,,1.0,False,False
+HPA,hif_targets,pancreas,8,8,7.0,0.42887985755305463,,1.0,False,False
+HPA,hif_targets,pbmc,7,7,6.0,0.4231900811268435,,1.0,False,False
+HPA,hif_targets,placenta,9,9,8.0,0.43347012036670896,,1.0,False,False
+HPA,hif_targets,prostate,9,9,8.0,0.43347012036670896,,1.0,False,False
+HPA,hif_targets,rectum,6,6,5.0,0.41588018699550783,,1.0,False,False
+HPA,hif_targets,salivary gland,11,11,10.0,0.44049328506521246,,1.0,False,False
+HPA,hif_targets,skeletal muscle,7,7,6.0,0.4231900811268435,,1.0,False,False
+HPA,hif_targets,skin,11,11,10.0,0.44049328506521246,,1.0,False,False
+HPA,hif_targets,small intestine,6,6,5.0,0.41588018699550783,,1.0,False,False
+HPA,hif_targets,spleen,4,4,3.0,0.3916251762710884,,1.0,False,False
+HPA,hif_targets,stomach,6,6,5.0,0.41588018699550783,,1.0,False,False
+HPA,hif_targets,testis,9,9,8.0,0.43347012036670896,,1.0,False,False
+HPA,hif_targets,thymus,8,8,7.0,0.42887985755305463,,1.0,False,False
+HPA,hif_targets,tongue,8,8,7.0,0.42887985755305463,,1.0,False,False
+HPA,hif_targets,vascular,6,6,5.0,0.41588018699550783,,1.0,False,False
+CellxGene,hallmark_hypoxia,bladder,9,2094,490.5434,7.51549251492758e-101,0.2314,7.51549251492758e-100,True,True
+CellxGene,hallmark_hypoxia,blood,10,3445,106.3288,8.203735208837607e-19,0.0283,8.203735208837607e-18,True,True
+CellxGene,hallmark_hypoxia,bone_marrow,28,8658,4515.2042,0.0,0.5201,0.0,True,True
+CellxGene,hallmark_hypoxia,brain,4,4101,995.3544,1.831913816024962e-215,0.2422,1.831913816024962e-214,True,True
+CellxGene,hallmark_hypoxia,colon,7,2685,1725.5129,0.0,0.6421,0.0,True,True
+CellxGene,hallmark_hypoxia,kidney,17,4620,812.3982,1.4329723656480838e-162,0.173,1.4329723656480839e-161,True,True
+CellxGene,hallmark_hypoxia,liver,2,1011,72.6558,1.543515951081578e-17,0.071,1.543515951081578e-16,True,True
+CellxGene,hallmark_hypoxia,pancreas,10,2126,980.8097,2.3674118457682155e-205,0.4593,2.3674118457682154e-204,True,True
+CellxGene,hallmark_hypoxia,prostate,2,1096,0.0653,0.7982337203154988,-0.0009,1.0,False,False
+CellxGene,hallmark_hypoxia,stomach,5,3254,551.257,5.469579040893025e-118,0.1684,5.4695790408930246e-117,True,True
+CellxGene,altitude_genes_114,bladder,9,2094,625.4158,8.018868293616714e-130,0.2961,8.018868293616713e-129,True,True
+CellxGene,altitude_genes_114,blood,10,3444,65.0321,1.422129137510198e-10,0.0163,1.4221291375101982e-09,True,True
+CellxGene,altitude_genes_114,bone_marrow,28,8658,4743.9253,0.0,0.5466,0.0,True,True
+CellxGene,altitude_genes_114,brain,4,4101,232.7792,3.4665844328286027e-50,0.0561,3.4665844328286025e-49,True,True
+CellxGene,altitude_genes_114,colon,7,2685,95.2321,2.473520637182159e-18,0.0333,2.4735206371821592e-17,True,True
+CellxGene,altitude_genes_114,kidney,17,4620,1508.2806,8.41038641406e-312,0.3242,8.4103864140603e-311,True,True
+CellxGene,altitude_genes_114,liver,2,1011,57.4074,3.5426675040288804e-14,0.0559,3.5426675040288806e-13,True,True
+CellxGene,altitude_genes_114,pancreas,10,2126,574.4203,6.45012426525535e-118,0.2672,6.45012426525535e-117,True,True
+CellxGene,altitude_genes_114,prostate,2,1096,7.8626,0.005046744016689411,0.0063,0.05046744016689411,True,False
+CellxGene,altitude_genes_114,stomach,5,3254,642.2494,1.1100665185822957e-137,0.1964,1.1100665185822958e-136,True,True
+CellxGene,ros_signature,bladder,9,2094,747.1753,4.959807372526003e-156,0.3545,4.9598073725260034e-155,True,True
+CellxGene,ros_signature,blood,10,3230,40.7645,5.520514603803442e-06,0.0099,5.520514603803442e-05,True,True
+CellxGene,ros_signature,bone_marrow,28,8658,2112.5884,0.0,0.2417,0.0,True,True
+CellxGene,ros_signature,brain,4,4101,75.4228,2.940974568077006e-16,0.0177,2.940974568077006e-15,True,True
+CellxGene,ros_signature,colon,7,2685,661.8046,1.0763187001187072e-139,0.2449,1.0763187001187072e-138,True,True
+CellxGene,ros_signature,kidney,17,4620,184.1569,1.2343835419098935e-30,0.0365,1.2343835419098935e-29,True,True
+CellxGene,ros_signature,liver,2,1011,1.1826,0.27683175553725675,0.0002,1.0,False,False
+CellxGene,ros_signature,pancreas,10,2126,779.7409,4.874177489746594e-162,0.3642,4.874177489746593e-161,True,True
+CellxGene,ros_signature,prostate,2,1096,0.9738,0.3237282874401203,-0.0,1.0,False,False
+CellxGene,ros_signature,stomach,5,3254,111.3896,3.677857093117678e-23,0.0331,3.6778570931176777e-22,True,True
+CellxGene,altitude_signature,bladder,9,2094,430.9814,4.3830658605162064e-88,0.2029,4.383065860516206e-87,True,True
+CellxGene,altitude_signature,blood,10,3265,38.3488,1.5090268101888056e-05,0.009,0.00015090268101888057,True,True
+CellxGene,altitude_signature,bone_marrow,28,8658,2135.338,0.0,0.2443,0.0,True,True
+CellxGene,altitude_signature,brain,4,4101,12.6288,0.005512079874599385,0.0024,0.05512079874599385,True,False
+CellxGene,altitude_signature,colon,7,2685,195.1762,2.016929299569403e-39,0.0706,2.0169292995694029e-38,True,True
+CellxGene,altitude_signature,kidney,17,4620,164.9771,8.433486064797858e-27,0.0324,8.433486064797858e-26,True,True
+CellxGene,altitude_signature,liver,2,1011,12.3988,0.0004296012022386497,0.0113,0.004296012022386497,True,True
+CellxGene,altitude_signature,pancreas,10,2126,1045.275,2.9674415779558925e-219,0.4897,2.9674415779558924e-218,True,True
+CellxGene,altitude_signature,prostate,2,1096,13.0652,0.0003008341141703121,0.011,0.003008341141703121,True,True
+CellxGene,altitude_signature,stomach,5,3254,131.855,1.5618931000064243e-27,0.0394,1.5618931000064242e-26,True,True
+CellxGene,hif_targets,bladder,9,2094,452.6195,1.015414604118981e-92,0.2132,1.015414604118981e-91,True,True
+CellxGene,hif_targets,blood,10,3438,28.3583,0.0008308366908536317,0.0056,0.008308366908536317,True,True
+CellxGene,hif_targets,bone_marrow,28,8658,3218.4517,0.0,0.3698,0.0,True,True
+CellxGene,hif_targets,brain,4,4101,165.5292,1.1742642254223029e-35,0.0397,1.174264225422303e-34,True,True
+CellxGene,hif_targets,colon,7,2685,243.8129,8.607153747707493e-50,0.0888,8.607153747707493e-49,True,True
+CellxGene,hif_targets,kidney,17,4620,1582.761,0.0,0.3404,0.0,True,True
+CellxGene,hif_targets,liver,2,1011,86.0217,1.7797111027387985e-20,0.0843,1.7797111027387985e-19,True,True
+CellxGene,hif_targets,pancreas,10,2126,569.9177,5.961829539303103e-117,0.2651,5.961829539303103e-116,True,True
+CellxGene,hif_targets,prostate,2,1096,11.4737,0.0007058730444678042,0.0096,0.007058730444678042,True,True
+CellxGene,hif_targets,stomach,5,3254,353.0379,3.872937155124209e-75,0.1074,3.872937155124209e-74,True,True
+CellxGene,combined_hcc_signature,bladder,9,2094,842.4169,1.4788749073964725e-176,0.4002,1.4788749073964724e-175,True,True
+CellxGene,combined_hcc_signature,blood,10,3404,31.0634,0.0002887132282200334,0.0065,0.002887132282200334,True,True
+CellxGene,combined_hcc_signature,bone_marrow,28,8658,3202.171,0.0,0.3679,0.0,True,True
+CellxGene,combined_hcc_signature,brain,4,4101,67.1894,1.7057801607090702e-14,0.0157,1.7057801607090703e-13,True,True
+CellxGene,combined_hcc_signature,colon,7,2685,179.8054,3.731957862988971e-36,0.0649,3.731957862988971e-35,True,True
+CellxGene,combined_hcc_signature,kidney,17,4620,213.1051,1.756053085869222e-36,0.0428,1.7560530858692218e-35,True,True
+CellxGene,combined_hcc_signature,liver,2,1011,21.7931,3.03697553603148e-06,0.0206,3.03697553603148e-05,True,True
+CellxGene,combined_hcc_signature,pancreas,10,2126,319.8765,1.5755685993098892e-63,0.1469,1.5755685993098892e-62,True,True
+CellxGene,combined_hcc_signature,prostate,2,1096,6.5494,0.010492219689388672,0.0051,0.10492219689388671,True,False
+CellxGene,combined_hcc_signature,stomach,5,3254,91.6669,5.825574016684419e-19,0.027,5.8255740166844186e-18,True,True

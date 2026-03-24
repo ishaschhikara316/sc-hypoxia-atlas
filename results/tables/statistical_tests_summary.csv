@@ -1,0 +1,4 @@
+test,n_comparisons,n_significant
+Kruskal-Wallis,184,54
+Dunn's post-hoc (Bonferroni),4062,1821
+Cliff's delta (large effect),3399,3219

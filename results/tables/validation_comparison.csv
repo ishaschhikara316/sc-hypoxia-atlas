@@ -1,0 +1,7 @@
+gene_set,validation_hypoxia_mean,validation_normoxia_mean,validation_log2fc,validation_ttest_pvalue,atlas_mean_specialist_score
+hallmark_hypoxia,4.4617,3.0395,0.5522,7.775294272605797e-10,153.265
+altitude_genes_114,4.8825,3.1246,0.6423,1.8922159533158048e-10,
+ros_signature,5.1899,3.2576,0.6702,1.0158143684588365e-05,89.2531
+altitude_signature,6.5164,2.8051,1.2131,4.926925813565029e-08,137.7872
+hif_targets,5.5296,3.0202,0.8703,5.192932930940207e-10,141.0063
+combined_hcc_signature,5.5889,3.0452,0.8739,7.01041127505257e-08,

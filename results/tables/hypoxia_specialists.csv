@@ -1,0 +1,19 @@
+cell_type,n_tissues_top_quartile,tissues_top_quartile,mean_score,median_score,max_score,n_tissues_present,source,gene_set
+macrophages,14,adipose tissue; bone marrow; breast; endometrium; fallopian tube; kidney; lung; pbmc; salivary gland; skin; spleen; stomach; testis; vascular,169.06580694346707,155.28522167487682,367.43366174055825,20,HPA,hallmark_hypoxia
+smooth muscle cells,8,esophagus; ovary; prostate; salivary gland; skeletal muscle; skin; thymus; tongue,155.68216566320018,160.3628489326765,254.7536945812808,18,HPA,hallmark_hypoxia
+fibroblasts,6,adipose tissue; fallopian tube; lung; salivary gland; stomach; thymus,163.74138871784345,156.2936781609195,363.2000000000001,16,HPA,hallmark_hypoxia
+t-cells,4,esophagus; liver; prostate; vascular,126.97055994498113,123.99870689655171,221.13884588318084,22,HPA,hallmark_hypoxia
+paneth cells,3,colon; rectum; small intestine,177.44105090311987,189.52463054187191,208.8334975369458,3,HPA,hallmark_hypoxia
+endothelial cells,3,lung; skeletal muscle; testis,126.68887794198139,118.06625615763548,191.52364532019703,18,HPA,hallmark_hypoxia
+macrophages,18,adipose tissue; bone marrow; breast; endometrium; fallopian tube; kidney; lung; pancreas; pbmc; prostate; salivary gland; skeletal muscle; skin; spleen; testis; thymus; tongue; vascular,134.09435064935064,106.98181818181818,366.9,20,HPA,ros_signature
+plasma cells,3,bone marrow; esophagus; stomach,65.34848484848484,58.34090909090909,118.6,8,HPA,ros_signature
+fibroblasts,3,esophagus; salivary gland; vascular,62.09010416666667,61.19886363636364,111.22727272727272,16,HPA,ros_signature
+granulocytes,3,fallopian tube; lung; tongue,95.47954545454544,87.66363636363639,128.65454545454543,4,HPA,ros_signature
+macrophages,19,adipose tissue; bone marrow; breast; endometrium; esophagus; fallopian tube; kidney; lung; pbmc; prostate; salivary gland; skeletal muscle; skin; spleen; stomach; testis; thymus; tongue; vascular,181.45496031746035,155.5801587301587,463.1666666666667,20,HPA,altitude_signature
+t-cells,6,breast; esophagus; fallopian tube; lymph node; prostate; skeletal muscle,100.19177609427608,90.17916666666667,182.68888888888887,22,HPA,altitude_signature
+mixed immune cells,3,ovary; pancreas; rectum,131.71481481481482,97.45555555555555,324.16666666666663,6,HPA,altitude_signature
+macrophages,11,adipose tissue; bone marrow; endometrium; fallopian tube; lung; pbmc; prostate; skeletal muscle; stomach; testis; vascular,151.61507857142857,142.505,274.63,20,HPA,hif_targets
+t-cells,7,adipose tissue; breast; esophagus; fallopian tube; prostate; skin; stomach,137.46349935064933,135.295,233.23228571428572,22,HPA,hif_targets
+plasma cells,4,bone marrow; liver; spleen; thymus,164.90033333333332,171.81900000000002,235.85,8,HPA,hif_targets
+endothelial cells,3,lung; salivary gland; testis,119.6733611111111,112.8435,217.16600000000005,18,HPA,hif_targets
+fibroblasts,3,lung; pancreas; vascular,131.3791909722222,114.13983333333333,480.58399999999995,16,HPA,hif_targets
